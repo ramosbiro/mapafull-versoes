@@ -1,17 +1,29 @@
 {
   "nome": "Vrumbi",
-  "versao": "0.265.0",
-  "codigo": 518,
+  "versao": "0.266.0",
+  "codigo": 519,
   "data": "29/11/2026",
-  "tamanho": 121325851,
-  "sha256": "c095088077e5681cafe99eb4c9c67397458cf231278ab323bd3a704c296fdab4",
-  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.265.0/Vrumbi-0.265.0.apk",
-  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.265.0/Vrumbi-relogio-0.265.0.apk",
+  "tamanho": 121327907,
+  "sha256": "13e39afd852ce6f5a739059ca72339fcd9403f38f6b8f179220d1624a5089bf7",
+  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.266.0/Vrumbi-0.266.0.apk",
+  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.266.0/Vrumbi-relogio-0.266.0.apk",
   "notas": [
-    "Rota mais rápida durante a viagem: a cada 2,5 min o Vrumbi confere se há caminho melhor daqui ao destino e, ganhando pelo menos 2 minutos, mostra \"Rota mais rápida: N min a menos\" com o botão Trocar -- a troca é sua.",
-    "Sem sinal na hora de calcular a rota (zona rural): em vez de \"Failed to fetch\", o Vrumbi avisa e tenta de novo sozinho assim que a internet voltar. O recálculo usa a primeira resposta boa (não espera todos os servidores) e não mostra mais avisos do \"evitar na rota\" no meio da viagem."
+    "O Vrumbi aprende os seus caminhos: ao chegar ao destino, ele guarda por onde você passou de verdade (só no seu celular). Na próxima rota para o mesmo lugar, saindo da mesma região, o \"seu caminho\" aparece e vem primeiro quando não é muito mais demorado. Desviou e foi por outro? Da próxima vez ele já sabe. O recálculo no meio da viagem também tenta voltar para o seu caminho."
   ],
   "versoes": [
+    {
+      "versao": "0.266.0",
+      "data": "29/11/2026",
+      "itens": [
+        "O Vrumbi aprende os seus caminhos: ao chegar ao destino, ele guarda por onde você passou de verdade (só no seu celular). Na próxima rota para o mesmo lugar, saindo da mesma região, o \"seu caminho\" aparece e vem primeiro quando não é muito mais demorado. Desviou e foi por outro? Da próxima vez ele já sabe. O recálculo no meio da viagem também tenta voltar para o seu caminho."
+      ],
+      "en": [
+        "Vrumbi learns your routes: when you arrive, it keeps where you actually drove (only on your phone). Next time to the same place from the same area, \"your usual route\" shows up and comes first when it is not much slower. Took another way? Next time it knows. Rerouting mid-trip also tries to get back to your usual way."
+      ],
+      "es": [
+        "Vrumbi aprende tus caminos: al llegar al destino guarda por dónde pasaste de verdad (solo en tu celular). La próxima ruta al mismo lugar, desde la misma zona, muestra \"tu camino de siempre\" primero cuando no es mucho más lento. ¿Te desviaste por otro? La próxima vez ya lo sabe. El recálculo en el viaje también intenta volver a tu camino."
+      ]
+    },
     {
       "versao": "0.265.0",
       "data": "29/11/2026",
@@ -162,19 +174,6 @@
       "es": [
         "Vrumbi responde al conducir: \"¿cuál es la velocidad máxima aquí?\" (la señal del mapa o la probable por el tipo de vía), \"¿hay peajes en el camino?\" / \"¿cuánto voy a pagar de peaje?\" (cuántos faltan, el próximo y el total) y \"¿cuál es el próximo giro?\".",
         "Corregido: preguntar \"¿hay peaje en el camino?\" activaba sin querer \"evitar peajes\"."
-      ]
-    },
-    {
-      "versao": "0.254.0",
-      "data": "19/11/2026",
-      "itens": [
-        "México entra no preço oficial de cada posto na rota (CRE, todos os postos do país): em \"Postos à frente\" e na pergunta \"qual o posto mais barato no caminho?\", em pesos mexicanos."
-      ],
-      "en": [
-        "Mexico joins the official price of each station on the route (CRE, every station in the country): in \"Stations ahead\" and in \"which is the cheapest gas station on the way?\", in Mexican pesos."
-      ],
-      "es": [
-        "México entra en el precio oficial de cada estación en la ruta (CRE, todas las estaciones del país): en \"Estaciones adelante\" y en \"¿cuál es la gasolinera más barata en el camino?\", en pesos mexicanos."
       ]
     }
   ]
