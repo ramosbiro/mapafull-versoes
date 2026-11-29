@@ -1,17 +1,33 @@
 {
   "nome": "Vrumbi",
-  "versao": "0.264.0",
-  "codigo": 517,
+  "versao": "0.265.0",
+  "codigo": 518,
   "data": "29/11/2026",
-  "tamanho": 121319035,
-  "sha256": "c57f38b85716cc09d68e0e08da89293527a5e5ca199eb3422f42f310f2007eaa",
-  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.264.0/Vrumbi-0.264.0.apk",
-  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.264.0/Vrumbi-relogio-0.264.0.apk",
+  "tamanho": 121325851,
+  "sha256": "c095088077e5681cafe99eb4c9c67397458cf231278ab323bd3a704c296fdab4",
+  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.265.0/Vrumbi-0.265.0.apk",
+  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.265.0/Vrumbi-relogio-0.265.0.apk",
   "notas": [
-    "Rotas que saem do bairro: as rotas agora são comparadas pela mesma régua (velocidade típica de cada tipo de via e um custo por conversão) e há uma candidata nova \"vias principais\". A recomendada (já selecionada) é a que tira você do bairro para a avenida, a estrada ou a rodovia, em vez de costurar ruas. O recálculo segue a mesma regra.",
-    "A linha azul da rota não some mais ao trocar o mapa de fundo (ao perder ou recuperar o sinal); sem sinal para recalcular, o Vrumbi avisa para seguir a linha azul de volta à rota."
+    "Rota mais rápida durante a viagem: a cada 2,5 min o Vrumbi confere se há caminho melhor daqui ao destino e, ganhando pelo menos 2 minutos, mostra \"Rota mais rápida: N min a menos\" com o botão Trocar -- a troca é sua.",
+    "Sem sinal na hora de calcular a rota (zona rural): em vez de \"Failed to fetch\", o Vrumbi avisa e tenta de novo sozinho assim que a internet voltar. O recálculo usa a primeira resposta boa (não espera todos os servidores) e não mostra mais avisos do \"evitar na rota\" no meio da viagem."
   ],
   "versoes": [
+    {
+      "versao": "0.265.0",
+      "data": "29/11/2026",
+      "itens": [
+        "Rota mais rápida durante a viagem: a cada 2,5 min o Vrumbi confere se há caminho melhor daqui ao destino e, ganhando pelo menos 2 minutos, mostra \"Rota mais rápida: N min a menos\" com o botão Trocar -- a troca é sua.",
+        "Sem sinal na hora de calcular a rota (zona rural): em vez de \"Failed to fetch\", o Vrumbi avisa e tenta de novo sozinho assim que a internet voltar. O recálculo usa a primeira resposta boa (não espera todos os servidores) e não mostra mais avisos do \"evitar na rota\" no meio da viagem."
+      ],
+      "en": [
+        "Faster route while driving: every 2.5 min Vrumbi checks for a better way to the destination and, saving at least 2 minutes, shows \"Faster route: N min less\" with a Switch button -- your call.",
+        "No signal when calculating the route (rural areas): instead of \"Failed to fetch\", Vrumbi says so and retries on its own as soon as the internet is back. Rerouting uses the first good answer and no longer shows \"avoid on route\" notices mid-trip."
+      ],
+      "es": [
+        "Ruta más rápida durante el viaje: cada 2,5 min Vrumbi revisa si hay un camino mejor al destino y, ganando al menos 2 minutos, muestra \"Ruta más rápida: N min menos\" con el botón Cambiar -- tú decides.",
+        "Sin señal al calcular la ruta (zona rural): en vez de \"Failed to fetch\", Vrumbi avisa y reintenta solo en cuanto vuelve internet. El recálculo usa la primera respuesta buena y ya no muestra avisos de \"evitar en la ruta\" en medio del viaje."
+      ]
+    },
     {
       "versao": "0.264.0",
       "data": "29/11/2026",
@@ -159,19 +175,6 @@
       ],
       "es": [
         "México entra en el precio oficial de cada estación en la ruta (CRE, todas las estaciones del país): en \"Estaciones adelante\" y en \"¿cuál es la gasolinera más barata en el camino?\", en pesos mexicanos."
-      ]
-    },
-    {
-      "versao": "0.253.0",
-      "data": "19/11/2026",
-      "itens": [
-        "Risco para o veículo estacionado também no Reino Unido (Inglaterra, País de Gales e Irlanda do Norte): ao marcar onde parou o carro, o Vrumbi diz quantos furtos de veículos e de objetos dentro deles a polícia registrou a até 300 m nos últimos 3 meses (data.police.uk). Onde a polícia não publica (Grande Manchester, Escócia), ele avisa que não há dados."
-      ],
-      "en": [
-        "Parked-vehicle risk also in the UK (England, Wales and Northern Ireland): when you mark where you parked, Vrumbi tells how many vehicle thefts and thefts from vehicles the police recorded within 300 m in the last 3 months (data.police.uk). Where the police do not publish (Greater Manchester, Scotland), it says there is no data."
-      ],
-      "es": [
-        "Riesgo para el vehículo estacionado también en el Reino Unido (Inglaterra, Gales e Irlanda del Norte): al marcar dónde dejaste el auto, Vrumbi dice cuántos robos de vehículos y de objetos dentro de ellos registró la policía a menos de 300 m en los últimos 3 meses (data.police.uk). Donde la policía no publica (Gran Mánchester, Escocia), avisa que no hay datos."
       ]
     }
   ]
