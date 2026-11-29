@@ -1,16 +1,33 @@
 {
   "nome": "Vrumbi",
-  "versao": "0.263.0",
-  "codigo": 516,
-  "data": "20/11/2026",
-  "tamanho": 121315095,
-  "sha256": "fdf9a1e884e0b98739375abcc2d5ceb57451cee43064e9cd829c2fbce4666513",
-  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.263.0/Vrumbi-0.263.0.apk",
-  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.263.0/Vrumbi-relogio-0.263.0.apk",
+  "versao": "0.264.0",
+  "codigo": 517,
+  "data": "29/11/2026",
+  "tamanho": 121319035,
+  "sha256": "c57f38b85716cc09d68e0e08da89293527a5e5ca199eb3422f42f310f2007eaa",
+  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.264.0/Vrumbi-0.264.0.apk",
+  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.264.0/Vrumbi-relogio-0.264.0.apk",
   "notas": [
-    "Vrumbi: \"deixa a seta azul\" (cor do ícone pela voz), \"aumenta o tamanho do ícone\" / \"diminui o ícone\" (50% a 200%) e \"qual o meu veículo?\"."
+    "Rotas que saem do bairro: as rotas agora são comparadas pela mesma régua (velocidade típica de cada tipo de via e um custo por conversão) e há uma candidata nova \"vias principais\". A recomendada (já selecionada) é a que tira você do bairro para a avenida, a estrada ou a rodovia, em vez de costurar ruas. O recálculo segue a mesma regra.",
+    "A linha azul da rota não some mais ao trocar o mapa de fundo (ao perder ou recuperar o sinal); sem sinal para recalcular, o Vrumbi avisa para seguir a linha azul de volta à rota."
   ],
   "versoes": [
+    {
+      "versao": "0.264.0",
+      "data": "29/11/2026",
+      "itens": [
+        "Rotas que saem do bairro: as rotas agora são comparadas pela mesma régua (velocidade típica de cada tipo de via e um custo por conversão) e há uma candidata nova \"vias principais\". A recomendada (já selecionada) é a que tira você do bairro para a avenida, a estrada ou a rodovia, em vez de costurar ruas. O recálculo segue a mesma regra.",
+        "A linha azul da rota não some mais ao trocar o mapa de fundo (ao perder ou recuperar o sinal); sem sinal para recalcular, o Vrumbi avisa para seguir a linha azul de volta à rota."
+      ],
+      "en": [
+        "Routes that leave the neighborhood: routes are now compared with the same ruler (typical speed of each road type plus a cost per turn) and there is a new \"main roads\" candidate. The recommended one (preselected) takes you out to the avenue, road or highway instead of zigzagging through streets. Rerouting follows the same rule.",
+        "The blue route line no longer disappears when the map base changes (losing or regaining signal); with no signal to reroute, Vrumbi tells you to follow the blue line back."
+      ],
+      "es": [
+        "Rutas que salen del barrio: las rutas ahora se comparan con la misma regla (velocidad típica de cada tipo de vía y un costo por giro) y hay una candidata nueva \"vías principales\". La recomendada (ya elegida) te saca a la avenida, carretera o autopista en vez de zigzaguear por calles. El recálculo sigue la misma regla.",
+        "La línea azul de la ruta ya no desaparece al cambiar el mapa base (al perder o recuperar la señal); sin señal para recalcular, Vrumbi avisa que sigas la línea azul de vuelta."
+      ]
+    },
     {
       "versao": "0.263.0",
       "data": "20/11/2026",
@@ -155,19 +172,6 @@
       ],
       "es": [
         "Riesgo para el vehículo estacionado también en el Reino Unido (Inglaterra, Gales e Irlanda del Norte): al marcar dónde dejaste el auto, Vrumbi dice cuántos robos de vehículos y de objetos dentro de ellos registró la policía a menos de 300 m en los últimos 3 meses (data.police.uk). Donde la policía no publica (Gran Mánchester, Escocia), avisa que no hay datos."
-      ]
-    },
-    {
-      "versao": "0.252.0",
-      "data": "19/11/2026",
-      "itens": [
-        "Vrumbi: pergunte \"quanto está a gasolina aqui?\" (ou etanol, diesel, GNV) -- ele diz o preço médio do litro na sua cidade pela ANP (ou o preço que você cadastrou em Meus veículos); fora do Brasil, a média oficial do país, na moeda de lá."
-      ],
-      "en": [
-        "Vrumbi: ask \"how much is gasoline here?\" (or ethanol, diesel, CNG) -- it tells the average price per litre in your city from ANP (or the price you entered in My vehicles); outside Brazil, the official country average, in the local currency."
-      ],
-      "es": [
-        "Vrumbi: pregunta \"¿cuánto está la gasolina aquí?\" (o etanol, diésel, GNV) -- dice el precio medio del litro en tu ciudad según la ANP (o el precio que registraste en Mis vehículos); fuera de Brasil, el promedio oficial del país, en la moneda local."
       ]
     }
   ]
