@@ -1,16 +1,29 @@
 {
   "nome": "Vrumbi",
-  "versao": "0.267.0",
-  "codigo": 520,
+  "versao": "0.268.0",
+  "codigo": 521,
   "data": "29/11/2026",
-  "tamanho": 121553277,
-  "sha256": "db2af5865c670fdd461d652891cf574e3b76255bc9d1f4fda08a38924b9fa7d8",
-  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.267.0/Vrumbi-0.267.0.apk",
-  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.267.0/Vrumbi-relogio-0.267.0.apk",
+  "tamanho": 121565477,
+  "sha256": "1da37fabf99bfd9f6ddcca9281cffe2400f1c9e718b5442c1314f306af2eff99",
+  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.268.0/Vrumbi-0.268.0.apk",
+  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.268.0/Vrumbi-relogio-0.268.0.apk",
   "notas": [
-    "Rota sem internet: o Vrumbi agora calcula e recalcula a rota no próprio celular quando o sinal some (zona rural, túnel, estrada). Com Wi-Fi ele baixa sozinho o mapa de rotas da região onde você está (a Grande SP e o interior paulista são cerca de 52 MB) e, ao iniciar uma viagem com Wi-Fi, os da rota. Em Mapas offline > Rotas sem internet dá para baixar ou apagar. As instruções usam o nome da rua que aparece no mapa da tela."
+    "Rotas sem internet dentro do mapa offline: baixou o mapa de um estado ou de um país, as rotas sem internet daquela área vêm junto, no mesmo download e na mesma barra (o tamanho mostrado já soma as duas). Não há mais nada para baixar à parte. Apagou o mapa, as rotas dele saem junto. Os mapas baixados antes completam as rotas sozinhos no Wi-Fi."
   ],
   "versoes": [
+    {
+      "versao": "0.268.0",
+      "data": "29/11/2026",
+      "itens": [
+        "Rotas sem internet dentro do mapa offline: baixou o mapa de um estado ou de um país, as rotas sem internet daquela área vêm junto, no mesmo download e na mesma barra (o tamanho mostrado já soma as duas). Não há mais nada para baixar à parte. Apagou o mapa, as rotas dele saem junto. Os mapas baixados antes completam as rotas sozinhos no Wi-Fi."
+      ],
+      "en": [
+        "Offline routes inside the offline map: download the map of a state or a country and its offline routes come along, in the same download and the same progress bar (the size shown already adds both). Nothing else to download separately. Delete the map and its routes go too. Maps downloaded before complete their routes by themselves on Wi-Fi."
+      ],
+      "es": [
+        "Rutas sin internet dentro del mapa sin conexión: al descargar el mapa de un estado o de un país, las rutas sin internet de esa zona vienen juntas, en la misma descarga y la misma barra (el tamaño mostrado ya suma las dos). No hay nada más que descargar aparte. Al borrar el mapa, sus rutas también se van. Los mapas descargados antes completan sus rutas solos con Wi-Fi."
+      ]
+    },
     {
       "versao": "0.267.0",
       "data": "29/11/2026",
@@ -158,19 +171,6 @@
       ],
       "es": [
         "Avisos oficiales del tiempo en 18 países más, de cada servicio meteorológico: Paraguay, Ecuador, Panamá, Costa Rica, República Dominicana, Belice, Turks y Caicos, Jordania, Catar, Baréin, Pakistán, Mongolia, Tanzania, Esuatini, Madagascar, Camerún, Nigeria e Islas Salomón. Solo aparece el aviso cuya área incluye dónde estás."
-      ]
-    },
-    {
-      "versao": "0.256.0",
-      "data": "19/11/2026",
-      "itens": [
-        "Mais perguntas ao Vrumbi dirigindo: \"qual a minha velocidade?\", \"quanto eu já andei?\" / \"quanto tempo eu dirigi?\", \"repete\" (a última instrução) e \"desliga a voz\" / \"silencia\" / \"liga a voz\" (a voz das manobras)."
-      ],
-      "en": [
-        "More questions for Vrumbi while driving: \"what is my speed?\", \"how far have I driven?\" / \"how long have I been driving?\", \"repeat\" (the last instruction) and \"turn off the voice\" / \"mute\" / \"turn on the voice\" (turn-by-turn voice)."
-      ],
-      "es": [
-        "Más preguntas a Vrumbi al conducir: \"¿a qué velocidad voy?\", \"¿cuánto he recorrido?\" / \"¿cuánto llevo manejando?\", \"repite\" (la última instrucción) y \"apaga la voz\" / \"silencio\" / \"activa la voz\" (la voz de las maniobras)."
       ]
     }
   ]
