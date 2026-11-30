@@ -1,19 +1,41 @@
 {
   "nome": "Vrumbi",
-  "versao": "0.271.0",
-  "codigo": 524,
+  "versao": "0.272.0",
+  "codigo": 525,
   "data": "30/11/2026",
-  "tamanho": 121574265,
-  "sha256": "55bb1bb3c49d9c5372e7ba83f01c3bc8c81018a0ada7013492db16ad11ceebd0",
-  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.271.0/Vrumbi-0.271.0.apk",
-  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.271.0/Vrumbi-relogio-0.271.0.apk",
+  "tamanho": 121580269,
+  "sha256": "da9c3a2a679abedf1cedb040d50f193f64b311785b5d1cb54af520204109d3a3",
+  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.272.0/Vrumbi-0.272.0.apk",
+  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.272.0/Vrumbi-relogio-0.272.0.apk",
   "notas": [
-    "Tela dividida: o gerenciador da divisa (trocar de lugar, fechar) aparece exatamente em cima da borda tocada -- em pé nas bordas laterais, deitado nas de cima e de baixo -- e acompanha a borda enquanto você arrasta. Vale também com duas janelas.",
-    "Player compacto embaixo: agora com todos os botões (anterior, -10 s, tocar/pausar, +10 s, próxima e parar) e o botão do vídeo quando a música vem do YouTube ou do YouTube Music.",
-    "Rolando a fila de músicas, a capa encolhe e a barra e os botões ficam fixos no alto; a lista rola livre por baixo. Voltando ao início, o player volta ao tamanho normal.",
-    "Pontos no mapa em perspectiva: com o mapa deitado, favoritos, radares, ícones dos locais, alertas e o pino do lugar diminuem com a distância e não aparecem mais no céu, acima do horizonte."
+    "Camadas e locais: as chaves de grupo e de assunto (como Área de risco, Análise criminal e Riscos e análise) mudam na hora do toque; antes só viravam depois de carregar tudo e um segundo toque desligava. Cada camada mostra \"carregando…\" e, se não der para carregar, a chave volta e o item avisa. Todas as 123 chaves da tela foram conferidas.",
+    "Mapa offline completo: baixou o mapa de um estado ou país, vêm junto, no mesmo download e na mesma barra, as rotas sem internet, as divisas do país, e no Brasil os postos da ANP e os endereços e estabelecimentos de todos os municípios do estado (busca sem internet); no mapa de SP, as camadas do GeoSampa. O tamanho mostrado já soma tudo. Mapas baixados antes completam sozinhos no Wi-Fi.",
+    "Player compacto: a barra da música aparece embaixo dos botões para arrastar e mudar o ponto da música.",
+    "Player na lateral sem nada tocando: os apps ficam um embaixo do outro, com o ícone e o nome inteiro."
   ],
   "versoes": [
+    {
+      "versao": "0.272.0",
+      "data": "30/11/2026",
+      "itens": [
+        "Camadas e locais: as chaves de grupo e de assunto (como Área de risco, Análise criminal e Riscos e análise) mudam na hora do toque; antes só viravam depois de carregar tudo e um segundo toque desligava. Cada camada mostra \"carregando…\" e, se não der para carregar, a chave volta e o item avisa. Todas as 123 chaves da tela foram conferidas.",
+        "Mapa offline completo: baixou o mapa de um estado ou país, vêm junto, no mesmo download e na mesma barra, as rotas sem internet, as divisas do país, e no Brasil os postos da ANP e os endereços e estabelecimentos de todos os municípios do estado (busca sem internet); no mapa de SP, as camadas do GeoSampa. O tamanho mostrado já soma tudo. Mapas baixados antes completam sozinhos no Wi-Fi.",
+        "Player compacto: a barra da música aparece embaixo dos botões para arrastar e mudar o ponto da música.",
+        "Player na lateral sem nada tocando: os apps ficam um embaixo do outro, com o ícone e o nome inteiro."
+      ],
+      "en": [
+        "Layers and places: group and topic switches (like Risk areas, Crime analysis and Risks and analysis) now flip on tap; before they only flipped after everything loaded and a second tap turned them off. Each layer shows \"loading…\" and, if it cannot load, the switch goes back and the item says so. All 123 switches were checked.",
+        "Complete offline map: download the map of a state or country and it brings, in the same download and progress bar, offline routes, the country borders and, in Brazil, ANP gas stations and the addresses and places of every municipality of the state (offline search); with the São Paulo map, the GeoSampa layers. The size shown already adds everything. Maps downloaded before complete by themselves on Wi-Fi.",
+        "Compact player: the song bar shows below the buttons so you can drag to another point of the song.",
+        "Side player with nothing playing: apps are listed one below the other, with icon and full name."
+      ],
+      "es": [
+        "Capas y lugares: los interruptores de grupo y de tema (como Área de riesgo, Análisis criminal y Riesgos y análisis) cambian al tocar; antes solo cambiaban tras cargar todo y un segundo toque los apagaba. Cada capa muestra \"cargando…\" y, si no puede cargar, el interruptor vuelve y el ítem avisa. Se revisaron los 123 interruptores.",
+        "Mapa sin conexión completo: al descargar el mapa de un estado o país vienen, en la misma descarga y barra, las rutas sin internet, los límites del país y, en Brasil, las gasolineras de la ANP y las direcciones y establecimientos de todos los municipios del estado (búsqueda sin internet); con el mapa de SP, las capas de GeoSampa. El tamaño mostrado ya suma todo. Los mapas descargados antes se completan solos con Wi-Fi.",
+        "Reproductor compacto: la barra de la canción aparece debajo de los botones para arrastrar a otro punto.",
+        "Reproductor lateral sin nada sonando: las apps quedan una debajo de otra, con ícono y nombre completo."
+      ]
+    },
     {
       "versao": "0.271.0",
       "data": "30/11/2026",
@@ -176,19 +198,6 @@
       ],
       "es": [
         "Vrumbi: \"comparte mi ubicación\" abre compartir del celular con la dirección, el enlace del mapa y, durante la ruta, la hora de llegada -- solo elige la conversación."
-      ]
-    },
-    {
-      "versao": "0.260.0",
-      "data": "20/11/2026",
-      "itens": [
-        "Vrumbi: durante a rota, diga \"adiciona uma parada no posto\" ou \"preciso abastecer\" e ele põe o próximo posto à frente como parada; com \"no posto mais barato\", escolhe o de menor preço oficial (onde houver)."
-      ],
-      "en": [
-        "Vrumbi: during a route, say \"add a gas stop\" or \"I need gas\" and it adds the next station ahead as a stop; with \"at the cheapest station\", it picks the lowest official price (where available)."
-      ],
-      "es": [
-        "Vrumbi: durante la ruta, di \"añade una parada en la gasolinera\" o \"necesito cargar gasolina\" y pone la próxima estación como parada; con \"en la más barata\", elige el menor precio oficial (donde lo haya)."
       ]
     }
   ]
