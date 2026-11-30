@@ -1,19 +1,33 @@
 {
   "nome": "Vrumbi",
-  "versao": "0.272.0",
-  "codigo": 525,
+  "versao": "0.273.0",
+  "codigo": 526,
   "data": "30/11/2026",
-  "tamanho": 121580269,
-  "sha256": "da9c3a2a679abedf1cedb040d50f193f64b311785b5d1cb54af520204109d3a3",
-  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.272.0/Vrumbi-0.272.0.apk",
-  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.272.0/Vrumbi-relogio-0.272.0.apk",
+  "tamanho": 121587429,
+  "sha256": "76d54d7310c4e9ca4abf060235006c0ba6ff963be97fb3007c3e8a56046125d8",
+  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.273.0/Vrumbi-0.273.0.apk",
+  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.273.0/Vrumbi-relogio-0.273.0.apk",
   "notas": [
-    "Camadas e locais: as chaves de grupo e de assunto (como Área de risco, Análise criminal e Riscos e análise) mudam na hora do toque; antes só viravam depois de carregar tudo e um segundo toque desligava. Cada camada mostra \"carregando…\" e, se não der para carregar, a chave volta e o item avisa. Todas as 123 chaves da tela foram conferidas.",
-    "Mapa offline completo: baixou o mapa de um estado ou país, vêm junto, no mesmo download e na mesma barra, as rotas sem internet, as divisas do país, e no Brasil os postos da ANP e os endereços e estabelecimentos de todos os municípios do estado (busca sem internet); no mapa de SP, as camadas do GeoSampa. O tamanho mostrado já soma tudo. Mapas baixados antes completam sozinhos no Wi-Fi.",
-    "Player compacto: a barra da música aparece embaixo dos botões para arrastar e mudar o ponto da música.",
-    "Player na lateral sem nada tocando: os apps ficam um embaixo do outro, com o ícone e o nome inteiro."
+    "Postos de combustível num cartão só (Camadas e locais): os postos da ANP com a nota de 0 a 5 (Brasil, sem internet) e, juntos, os postos que não estão na ANP -- do mapa colaborativo e da base de lugares do app (também em outros países). O mesmo posto nas duas fontes aparece uma vez, com a nota da ANP. Com o filtro de nota, ficam só os da ANP. O item que ficava dentro de Serviços saiu; \"mostra os postos\" pela voz liga o cartão.",
+    "A chave dos postos liga na hora (antes esperava abrir o arquivo da ANP) e os pontos \"com internet, de perto\" tentam de novo quando os servidores públicos estão lotados."
   ],
   "versoes": [
+    {
+      "versao": "0.273.0",
+      "data": "30/11/2026",
+      "itens": [
+        "Postos de combustível num cartão só (Camadas e locais): os postos da ANP com a nota de 0 a 5 (Brasil, sem internet) e, juntos, os postos que não estão na ANP -- do mapa colaborativo e da base de lugares do app (também em outros países). O mesmo posto nas duas fontes aparece uma vez, com a nota da ANP. Com o filtro de nota, ficam só os da ANP. O item que ficava dentro de Serviços saiu; \"mostra os postos\" pela voz liga o cartão.",
+        "A chave dos postos liga na hora (antes esperava abrir o arquivo da ANP) e os pontos \"com internet, de perto\" tentam de novo quando os servidores públicos estão lotados."
+      ],
+      "en": [
+        "Gas stations in a single card (Layers and places): ANP stations with their 0-5 rating (Brazil, offline) together with stations not in the ANP -- from the community map and the app places base (also in other countries). A station in both sources shows once, with the ANP rating. With a rating filter, only ANP stations stay. The item inside Services is gone; saying \"show gas stations\" turns on the card.",
+        "The gas station switch turns on instantly (it used to wait for the ANP file) and \"online, up close\" points retry when the public servers are busy."
+      ],
+      "es": [
+        "Gasolineras en una sola tarjeta (Capas y lugares): las de la ANP con su nota de 0 a 5 (Brasil, sin internet) junto con las que no están en la ANP -- del mapa colaborativo y de la base de lugares de la app (también en otros países). La misma gasolinera en ambas fuentes aparece una vez, con la nota de la ANP. Con filtro de nota quedan solo las de la ANP. Se quitó el ítem de Servicios; decir \"muestra las gasolineras\" enciende la tarjeta.",
+        "El interruptor de gasolineras enciende al instante (antes esperaba abrir el archivo de la ANP) y los puntos \"con internet, de cerca\" reintentan cuando los servidores públicos están llenos."
+      ]
+    },
     {
       "versao": "0.272.0",
       "data": "30/11/2026",
@@ -185,19 +199,6 @@
       ],
       "es": [
         "Vrumbi: \"¿cuánto caminé hoy?\" / \"¿cuántas calorías gasté?\" (pasos, km y kcal de hoy), \"¿cómo dormí anoche?\", \"¿cuál es mi pulso ahora?\", \"¿a qué hora es la puesta del sol?\" y \"¿cuál es la fase de la luna?\" (calculados en el aparato)."
-      ]
-    },
-    {
-      "versao": "0.261.0",
-      "data": "20/11/2026",
-      "itens": [
-        "Vrumbi: \"compartilha minha localização\" ou \"manda minha localização pra minha esposa\" abre o compartilhar do celular com o endereço, o link do mapa e, durante a rota, a hora de chegada -- é só escolher a conversa."
-      ],
-      "en": [
-        "Vrumbi: \"share my location\" opens the phone share sheet with the address, a map link and, during a route, the arrival time -- just pick the chat."
-      ],
-      "es": [
-        "Vrumbi: \"comparte mi ubicación\" abre compartir del celular con la dirección, el enlace del mapa y, durante la ruta, la hora de llegada -- solo elige la conversación."
       ]
     }
   ]
