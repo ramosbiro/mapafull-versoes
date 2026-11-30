@@ -1,16 +1,29 @@
 {
   "nome": "Vrumbi",
-  "versao": "0.274.0",
-  "codigo": 527,
+  "versao": "0.275.0",
+  "codigo": 528,
   "data": "30/11/2026",
-  "tamanho": 121590049,
-  "sha256": "900c7b0213027e45f1e86f6d55f9c8253d96ae67849b083d23d835fc81b0ec9f",
-  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.274.0/Vrumbi-0.274.0.apk",
-  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.274.0/Vrumbi-relogio-0.274.0.apk",
+  "tamanho": 121590793,
+  "sha256": "bbda9f29b2d09c996412888e6f871586272b8891f7226473942a5d4e98496475",
+  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.275.0/Vrumbi-0.275.0.apk",
+  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.275.0/Vrumbi-relogio-0.275.0.apk",
   "notas": [
-    "Postos de combustível, um só por posto e todos classificados: no Brasil vale a ANP (todo posto em funcionamento tem registro) -- cada posto aparece uma vez, com a nota de 0 a 5; o que vem de outras fontes e já está na ANP (até pela bandeira ou pelo nome) não repete. Os postos sem registro na ANP (e os de outros países) aparecem no mesmo estilo, na bolinha cinza \"–\", e ao tocar mostram \"sem registro na ANP\"."
+    "GeoSampa sem o quadriculado: as camadas que a Prefeitura publica a partir de grades (Faixa Não Edificável, Carta Geotécnica, Massa d'Água, Represa, Cadernos de Drenagem, Mananciais Billings e as Manchas de Inundação de 5, 25 e 100 anos) foram suavizadas -- bordas lisas e, nas manchas de inundação, os milhares de quadradinhos viraram uma mancha só. Os arquivos ficaram até 5 vezes menores."
   ],
   "versoes": [
+    {
+      "versao": "0.275.0",
+      "data": "30/11/2026",
+      "itens": [
+        "GeoSampa sem o quadriculado: as camadas que a Prefeitura publica a partir de grades (Faixa Não Edificável, Carta Geotécnica, Massa d'Água, Represa, Cadernos de Drenagem, Mananciais Billings e as Manchas de Inundação de 5, 25 e 100 anos) foram suavizadas -- bordas lisas e, nas manchas de inundação, os milhares de quadradinhos viraram uma mancha só. Os arquivos ficaram até 5 vezes menores."
+      ],
+      "en": [
+        "GeoSampa without the pixelated look: layers the city publishes from grids (non-building strips, geotechnical chart, water bodies, reservoir, drainage plans, Billings watershed and the 5, 25 and 100-year flood zones) were smoothed -- clean edges, and in flood zones thousands of little squares became a single area. Files are up to 5 times smaller."
+      ],
+      "es": [
+        "GeoSampa sin el cuadriculado: las capas que la Municipalidad publica a partir de grillas (franja no edificable, carta geotécnica, masas de agua, represa, cuadernos de drenaje, cuenca Billings y las manchas de inundación de 5, 25 y 100 años) se suavizaron -- bordes lisos y, en las manchas de inundación, miles de cuadraditos se volvieron una sola mancha. Los archivos quedaron hasta 5 veces más chicos."
+      ]
+    },
     {
       "versao": "0.274.0",
       "data": "30/11/2026",
@@ -185,19 +198,6 @@
       "es": [
         "Rutas que salen del barrio: las rutas ahora se comparan con la misma regla (velocidad típica de cada tipo de vía y un costo por giro) y hay una candidata nueva \"vías principales\". La recomendada (ya elegida) te saca a la avenida, carretera o autopista en vez de zigzaguear por calles. El recálculo sigue la misma regla.",
         "La línea azul de la ruta ya no desaparece al cambiar el mapa base (al perder o recuperar la señal); sin señal para recalcular, Vrumbi avisa que sigas la línea azul de vuelta."
-      ]
-    },
-    {
-      "versao": "0.263.0",
-      "data": "20/11/2026",
-      "itens": [
-        "Vrumbi: \"deixa a seta azul\" (cor do ícone pela voz), \"aumenta o tamanho do ícone\" / \"diminui o ícone\" (50% a 200%) e \"qual o meu veículo?\"."
-      ],
-      "en": [
-        "Vrumbi: \"make the arrow blue\" (icon color by voice), \"make the icon bigger\" / \"smaller\" (50% to 200%) and \"what is my vehicle?\"."
-      ],
-      "es": [
-        "Vrumbi: \"pon la flecha azul\" (color del ícono por voz), \"agranda el ícono\" / \"achica el ícono\" (50% a 200%) y \"¿cuál es mi vehículo?\"."
       ]
     }
   ]
