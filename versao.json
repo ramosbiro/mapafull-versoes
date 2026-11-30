@@ -1,16 +1,29 @@
 {
   "nome": "Vrumbi",
-  "versao": "0.268.0",
-  "codigo": 521,
-  "data": "29/11/2026",
-  "tamanho": 121565477,
-  "sha256": "1da37fabf99bfd9f6ddcca9281cffe2400f1c9e718b5442c1314f306af2eff99",
-  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.268.0/Vrumbi-0.268.0.apk",
-  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.268.0/Vrumbi-relogio-0.268.0.apk",
+  "versao": "0.269.0",
+  "codigo": 522,
+  "data": "30/11/2026",
+  "tamanho": 121566257,
+  "sha256": "9dc7eec56604af307613ba330c7e35358877244b933e33f714d9407a02de0056",
+  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.269.0/Vrumbi-0.269.0.apk",
+  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.269.0/Vrumbi-relogio-0.269.0.apk",
   "notas": [
-    "Rotas sem internet dentro do mapa offline: baixou o mapa de um estado ou de um país, as rotas sem internet daquela área vêm junto, no mesmo download e na mesma barra (o tamanho mostrado já soma as duas). Não há mais nada para baixar à parte. Apagou o mapa, as rotas dele saem junto. Os mapas baixados antes completam as rotas sozinhos no Wi-Fi."
+    "O Vrumbi que espera no destino agora segue a perspectiva do mapa: lá longe, no horizonte da navegação 3D, aparece pequenininho e meio transparente, e vai crescendo conforme você se aproxima, até o tamanho normal na chegada. Não chama mais atenção no meio do caminho."
   ],
   "versoes": [
+    {
+      "versao": "0.269.0",
+      "data": "30/11/2026",
+      "itens": [
+        "O Vrumbi que espera no destino agora segue a perspectiva do mapa: lá longe, no horizonte da navegação 3D, aparece pequenininho e meio transparente, e vai crescendo conforme você se aproxima, até o tamanho normal na chegada. Não chama mais atenção no meio do caminho."
+      ],
+      "en": [
+        "The Vrumbi waiting at the destination now follows the map perspective: far away, on the horizon of the 3D navigation, it shows up tiny and semi-transparent and grows as you get closer, reaching full size on arrival. No more drawing attention mid-trip."
+      ],
+      "es": [
+        "El Vrumbi que espera en el destino ahora sigue la perspectiva del mapa: a lo lejos, en el horizonte de la navegación 3D, aparece pequeñito y semitransparente, y crece a medida que te acercas, hasta el tamaño normal al llegar. Ya no llama la atención en medio del camino."
+      ]
+    },
     {
       "versao": "0.268.0",
       "data": "29/11/2026",
@@ -158,19 +171,6 @@
       ],
       "es": [
         "Riesgo para el vehículo estacionado también en Chicago, San Francisco, Seattle y Nueva York: al marcar dónde dejaste el auto, Vrumbi dice cuántos robos de vehículos y de objetos dentro de ellos registró la policía de la ciudad a menos de 300 m en los últimos 3 meses publicados."
-      ]
-    },
-    {
-      "versao": "0.257.0",
-      "data": "19/11/2026",
-      "itens": [
-        "Avisos oficiais de tempo em mais 18 países, pelos serviços de meteorologia de cada um: Paraguai, Equador, Panamá, Costa Rica, República Dominicana, Belize, Turks e Caicos, Jordânia, Catar, Bahrein, Paquistão, Mongólia, Tanzânia, Essuatíni, Madagascar, Camarões, Nigéria e Ilhas Salomão. Só aparece o aviso cuja área inclui onde você está."
-      ],
-      "en": [
-        "Official weather warnings in 18 more countries, from each national weather service: Paraguay, Ecuador, Panama, Costa Rica, Dominican Republic, Belize, Turks and Caicos, Jordan, Qatar, Bahrain, Pakistan, Mongolia, Tanzania, Eswatini, Madagascar, Cameroon, Nigeria and Solomon Islands. Only warnings whose area includes where you are show up."
-      ],
-      "es": [
-        "Avisos oficiales del tiempo en 18 países más, de cada servicio meteorológico: Paraguay, Ecuador, Panamá, Costa Rica, República Dominicana, Belice, Turks y Caicos, Jordania, Catar, Baréin, Pakistán, Mongolia, Tanzania, Esuatini, Madagascar, Camerún, Nigeria e Islas Salomón. Solo aparece el aviso cuya área incluye dónde estás."
       ]
     }
   ]
