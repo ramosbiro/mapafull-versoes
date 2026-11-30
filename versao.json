@@ -1,16 +1,29 @@
 {
   "nome": "Vrumbi",
-  "versao": "0.266.0",
-  "codigo": 519,
+  "versao": "0.267.0",
+  "codigo": 520,
   "data": "29/11/2026",
-  "tamanho": 121327907,
-  "sha256": "13e39afd852ce6f5a739059ca72339fcd9403f38f6b8f179220d1624a5089bf7",
-  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.266.0/Vrumbi-0.266.0.apk",
-  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.266.0/Vrumbi-relogio-0.266.0.apk",
+  "tamanho": 121553277,
+  "sha256": "db2af5865c670fdd461d652891cf574e3b76255bc9d1f4fda08a38924b9fa7d8",
+  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.267.0/Vrumbi-0.267.0.apk",
+  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.267.0/Vrumbi-relogio-0.267.0.apk",
   "notas": [
-    "O Vrumbi aprende os seus caminhos: ao chegar ao destino, ele guarda por onde você passou de verdade (só no seu celular). Na próxima rota para o mesmo lugar, saindo da mesma região, o \"seu caminho\" aparece e vem primeiro quando não é muito mais demorado. Desviou e foi por outro? Da próxima vez ele já sabe. O recálculo no meio da viagem também tenta voltar para o seu caminho."
+    "Rota sem internet: o Vrumbi agora calcula e recalcula a rota no próprio celular quando o sinal some (zona rural, túnel, estrada). Com Wi-Fi ele baixa sozinho o mapa de rotas da região onde você está (a Grande SP e o interior paulista são cerca de 52 MB) e, ao iniciar uma viagem com Wi-Fi, os da rota. Em Mapas offline > Rotas sem internet dá para baixar ou apagar. As instruções usam o nome da rua que aparece no mapa da tela."
   ],
   "versoes": [
+    {
+      "versao": "0.267.0",
+      "data": "29/11/2026",
+      "itens": [
+        "Rota sem internet: o Vrumbi agora calcula e recalcula a rota no próprio celular quando o sinal some (zona rural, túnel, estrada). Com Wi-Fi ele baixa sozinho o mapa de rotas da região onde você está (a Grande SP e o interior paulista são cerca de 52 MB) e, ao iniciar uma viagem com Wi-Fi, os da rota. Em Mapas offline > Rotas sem internet dá para baixar ou apagar. As instruções usam o nome da rua que aparece no mapa da tela."
+      ],
+      "en": [
+        "Offline routes: Vrumbi now calculates and recalculates the route on the phone itself when the signal drops (rural areas, tunnels, highways). On Wi-Fi it downloads the route map of the area where you are by itself (around 52 MB for the São Paulo region) and, when a trip starts on Wi-Fi, the ones along the route. Offline maps > Offline routes lets you download or delete them. Instructions use the street name shown on the map."
+      ],
+      "es": [
+        "Rutas sin internet: Vrumbi ahora calcula y recalcula la ruta en el propio celular cuando se pierde la señal (zona rural, túnel, carretera). Con Wi-Fi descarga solo el mapa de rutas de la zona donde estás (unos 52 MB para la región de São Paulo) y, al iniciar un viaje con Wi-Fi, los de la ruta. En Mapas sin conexión > Rutas sin internet puedes descargarlos o borrarlos. Las instrucciones usan el nombre de la calle que aparece en el mapa."
+      ]
+    },
     {
       "versao": "0.266.0",
       "data": "29/11/2026",
@@ -158,22 +171,6 @@
       ],
       "es": [
         "Más preguntas a Vrumbi al conducir: \"¿a qué velocidad voy?\", \"¿cuánto he recorrido?\" / \"¿cuánto llevo manejando?\", \"repite\" (la última instrucción) y \"apaga la voz\" / \"silencio\" / \"activa la voz\" (la voz de las maniobras)."
-      ]
-    },
-    {
-      "versao": "0.255.0",
-      "data": "19/11/2026",
-      "itens": [
-        "Vrumbi responde ao dirigir: \"qual a velocidade máxima aqui?\" (o limite da placa no mapa ou o provável pelo tipo da via), \"tem pedágio no caminho?\" / \"quanto vou pagar de pedágio?\" (quantos faltam, o próximo e o total) e \"qual a próxima curva?\".",
-        "Corrigido: perguntar \"tem pedágio no caminho?\" ligava sem querer o \"evitar pedágio\"."
-      ],
-      "en": [
-        "Vrumbi answers while driving: \"what is the speed limit here?\" (the sign on the map or the probable one by road type), \"are there tolls on the way?\" / \"how much will I pay in tolls?\" (how many left, the next one and the total) and \"what is the next turn?\".",
-        "Fixed: asking \"is there a toll on the way?\" used to turn on \"avoid tolls\" by mistake."
-      ],
-      "es": [
-        "Vrumbi responde al conducir: \"¿cuál es la velocidad máxima aquí?\" (la señal del mapa o la probable por el tipo de vía), \"¿hay peajes en el camino?\" / \"¿cuánto voy a pagar de peaje?\" (cuántos faltan, el próximo y el total) y \"¿cuál es el próximo giro?\".",
-        "Corregido: preguntar \"¿hay peaje en el camino?\" activaba sin querer \"evitar peajes\"."
       ]
     }
   ]
