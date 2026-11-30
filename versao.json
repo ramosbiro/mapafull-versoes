@@ -1,17 +1,29 @@
 {
   "nome": "Vrumbi",
-  "versao": "0.273.0",
-  "codigo": 526,
+  "versao": "0.274.0",
+  "codigo": 527,
   "data": "30/11/2026",
-  "tamanho": 121587429,
-  "sha256": "76d54d7310c4e9ca4abf060235006c0ba6ff963be97fb3007c3e8a56046125d8",
-  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.273.0/Vrumbi-0.273.0.apk",
-  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.273.0/Vrumbi-relogio-0.273.0.apk",
+  "tamanho": 121590049,
+  "sha256": "900c7b0213027e45f1e86f6d55f9c8253d96ae67849b083d23d835fc81b0ec9f",
+  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.274.0/Vrumbi-0.274.0.apk",
+  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.274.0/Vrumbi-relogio-0.274.0.apk",
   "notas": [
-    "Postos de combustível num cartão só (Camadas e locais): os postos da ANP com a nota de 0 a 5 (Brasil, sem internet) e, juntos, os postos que não estão na ANP -- do mapa colaborativo e da base de lugares do app (também em outros países). O mesmo posto nas duas fontes aparece uma vez, com a nota da ANP. Com o filtro de nota, ficam só os da ANP. O item que ficava dentro de Serviços saiu; \"mostra os postos\" pela voz liga o cartão.",
-    "A chave dos postos liga na hora (antes esperava abrir o arquivo da ANP) e os pontos \"com internet, de perto\" tentam de novo quando os servidores públicos estão lotados."
+    "Postos de combustível, um só por posto e todos classificados: no Brasil vale a ANP (todo posto em funcionamento tem registro) -- cada posto aparece uma vez, com a nota de 0 a 5; o que vem de outras fontes e já está na ANP (até pela bandeira ou pelo nome) não repete. Os postos sem registro na ANP (e os de outros países) aparecem no mesmo estilo, na bolinha cinza \"–\", e ao tocar mostram \"sem registro na ANP\"."
   ],
   "versoes": [
+    {
+      "versao": "0.274.0",
+      "data": "30/11/2026",
+      "itens": [
+        "Postos de combustível, um só por posto e todos classificados: no Brasil vale a ANP (todo posto em funcionamento tem registro) -- cada posto aparece uma vez, com a nota de 0 a 5; o que vem de outras fontes e já está na ANP (até pela bandeira ou pelo nome) não repete. Os postos sem registro na ANP (e os de outros países) aparecem no mesmo estilo, na bolinha cinza \"–\", e ao tocar mostram \"sem registro na ANP\"."
+      ],
+      "en": [
+        "Gas stations, one per station and all classified: in Brazil the ANP rules (every operating station is registered) -- each station shows once with its 0-5 rating; stations from other sources already in the ANP (even by brand or name) do not repeat. Stations not registered with the ANP (and those in other countries) show in the same style, as a grey \"–\" dot, and tapping says \"not registered with ANP\"."
+      ],
+      "es": [
+        "Gasolineras, una sola por gasolinera y todas clasificadas: en Brasil manda la ANP (toda gasolinera en funcionamiento está registrada) -- cada una aparece una vez con su nota de 0 a 5; las de otras fuentes que ya están en la ANP (incluso por bandera o nombre) no se repiten. Las que no tienen registro en la ANP (y las de otros países) aparecen con el mismo estilo, en el punto gris \"–\", y al tocar dicen \"sin registro en la ANP\"."
+      ]
+    },
     {
       "versao": "0.273.0",
       "data": "30/11/2026",
@@ -186,19 +198,6 @@
       ],
       "es": [
         "Vrumbi: \"pon la flecha azul\" (color del ícono por voz), \"agranda el ícono\" / \"achica el ícono\" (50% a 200%) y \"¿cuál es mi vehículo?\"."
-      ]
-    },
-    {
-      "versao": "0.262.0",
-      "data": "20/11/2026",
-      "itens": [
-        "Vrumbi: \"quanto eu caminhei hoje?\" / \"quantas calorias eu gastei?\" (passos, km e kcal de hoje), \"como dormi essa noite?\", \"qual meu batimento agora?\", \"que horas o sol se põe?\" e \"qual a fase da lua?\" (calculados no próprio aparelho)."
-      ],
-      "en": [
-        "Vrumbi: \"how much did I walk today?\" / \"how many calories did I burn?\" (today's steps, km and kcal), \"how did I sleep?\", \"what is my heart rate now?\", \"what time is sunset?\" and \"what is the moon phase?\" (computed on the device)."
-      ],
-      "es": [
-        "Vrumbi: \"¿cuánto caminé hoy?\" / \"¿cuántas calorías gasté?\" (pasos, km y kcal de hoy), \"¿cómo dormí anoche?\", \"¿cuál es mi pulso ahora?\", \"¿a qué hora es la puesta del sol?\" y \"¿cuál es la fase de la luna?\" (calculados en el aparato)."
       ]
     }
   ]
