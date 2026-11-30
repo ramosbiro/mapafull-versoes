@@ -1,18 +1,41 @@
 {
   "nome": "Vrumbi",
-  "versao": "0.270.0",
-  "codigo": 523,
+  "versao": "0.271.0",
+  "codigo": 524,
   "data": "30/11/2026",
-  "tamanho": 121570501,
-  "sha256": "4f3ba2e4a2ed25e9bf29b91dc4aa32a3d107038b302242ab4316f72d4bb47d7d",
-  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.270.0/Vrumbi-0.270.0.apk",
-  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.270.0/Vrumbi-relogio-0.270.0.apk",
+  "tamanho": 121574265,
+  "sha256": "55bb1bb3c49d9c5372e7ba83f01c3bc8c81018a0ada7013492db16ad11ceebd0",
+  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.271.0/Vrumbi-0.271.0.apk",
+  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.271.0/Vrumbi-relogio-0.271.0.apk",
   "notas": [
-    "Player de mídia: o botão ‹ de voltar para a lista de players aparece em todos os tamanhos (também encaixado no canto e compacto), e o voltar do Android sai do YouTube ou dos Arquivos para a lista, sem fechar o player.",
-    "Na tela dividida estreita, os botões de controle ficam numa linha só (encolhem juntos), sem cair para a linha de baixo.",
-    "Vídeo do YouTube e do YouTube Music no player do Vrumbi: com algo tocando num desses apps, o botão \"Ver o vídeo aqui\" traz o vídeo para o player, do mesmo ponto. Saindo pelo \"Abrir o YouTube\" do player, ao voltar ao Vrumbi o vídeo escolhido lá continua aqui sozinho. Vídeo na tela só com o carro parado."
+    "Tela dividida: o gerenciador da divisa (trocar de lugar, fechar) aparece exatamente em cima da borda tocada -- em pé nas bordas laterais, deitado nas de cima e de baixo -- e acompanha a borda enquanto você arrasta. Vale também com duas janelas.",
+    "Player compacto embaixo: agora com todos os botões (anterior, -10 s, tocar/pausar, +10 s, próxima e parar) e o botão do vídeo quando a música vem do YouTube ou do YouTube Music.",
+    "Rolando a fila de músicas, a capa encolhe e a barra e os botões ficam fixos no alto; a lista rola livre por baixo. Voltando ao início, o player volta ao tamanho normal.",
+    "Pontos no mapa em perspectiva: com o mapa deitado, favoritos, radares, ícones dos locais, alertas e o pino do lugar diminuem com a distância e não aparecem mais no céu, acima do horizonte."
   ],
   "versoes": [
+    {
+      "versao": "0.271.0",
+      "data": "30/11/2026",
+      "itens": [
+        "Tela dividida: o gerenciador da divisa (trocar de lugar, fechar) aparece exatamente em cima da borda tocada -- em pé nas bordas laterais, deitado nas de cima e de baixo -- e acompanha a borda enquanto você arrasta. Vale também com duas janelas.",
+        "Player compacto embaixo: agora com todos os botões (anterior, -10 s, tocar/pausar, +10 s, próxima e parar) e o botão do vídeo quando a música vem do YouTube ou do YouTube Music.",
+        "Rolando a fila de músicas, a capa encolhe e a barra e os botões ficam fixos no alto; a lista rola livre por baixo. Voltando ao início, o player volta ao tamanho normal.",
+        "Pontos no mapa em perspectiva: com o mapa deitado, favoritos, radares, ícones dos locais, alertas e o pino do lugar diminuem com a distância e não aparecem mais no céu, acima do horizonte."
+      ],
+      "en": [
+        "Split screen: the divider manager (swap, close) shows exactly on the border you tapped -- upright on side borders, lying on top and bottom ones -- and follows the border while you drag. Also with two windows.",
+        "Compact player at the bottom: now with every button (previous, -10 s, play/pause, +10 s, next and stop) and the video button when the music comes from YouTube or YouTube Music.",
+        "Scrolling the song queue, the cover shrinks and the bar and buttons stay pinned on top; the list scrolls freely below. Back at the top, the player returns to its normal size.",
+        "Map points in perspective: with the map tilted, favorites, speed cameras, place icons, alerts and the place pin get smaller with distance and no longer show in the sky above the horizon."
+      ],
+      "es": [
+        "Pantalla dividida: el gestor del divisor (cambiar de lugar, cerrar) aparece justo sobre el borde tocado -- vertical en los bordes laterales, horizontal arriba y abajo -- y acompaña el borde mientras arrastras. También con dos ventanas.",
+        "Reproductor compacto abajo: ahora con todos los botones (anterior, -10 s, reproducir/pausar, +10 s, siguiente y detener) y el botón del video cuando la música viene de YouTube o YouTube Music.",
+        "Al desplazar la cola de canciones, la portada se achica y la barra y los botones quedan fijos arriba; la lista se desplaza libre debajo. Al volver al inicio, el reproductor vuelve a su tamaño normal.",
+        "Puntos del mapa en perspectiva: con el mapa inclinado, favoritos, radares, íconos de lugares, alertas y el pin del lugar se achican con la distancia y ya no aparecen en el cielo sobre el horizonte."
+      ]
+    },
     {
       "versao": "0.270.0",
       "data": "30/11/2026",
@@ -166,19 +189,6 @@
       ],
       "es": [
         "Vrumbi: durante la ruta, di \"añade una parada en la gasolinera\" o \"necesito cargar gasolina\" y pone la próxima estación como parada; con \"en la más barata\", elige el menor precio oficial (donde lo haya)."
-      ]
-    },
-    {
-      "versao": "0.259.0",
-      "data": "19/11/2026",
-      "itens": [
-        "Vrumbi: \"qual o nome dessa rua?\" e \"qual o CEP daqui?\" (o endereço com bairro, cidade e CEP), \"que horas eu chego?\" / \"vou chegar atrasado?\" (a chegada e o que falta), \"tem trânsito pela frente?\" (os avisos da comunidade à frente; o app não tem trânsito ao vivo) e \"volta para minha posição\"."
-      ],
-      "en": [
-        "Vrumbi: \"what street is this?\" and \"what is the postcode here?\" (address with district, city and postcode), \"what time will I arrive?\" (arrival and what is left), \"is there traffic ahead?\" (community reports ahead; the app has no live traffic) and \"back to my position\"."
-      ],
-      "es": [
-        "Vrumbi: \"¿qué calle es esta?\" y \"¿cuál es el código postal aquí?\" (dirección con barrio, ciudad y código), \"¿a qué hora llego?\" (llegada y lo que falta), \"¿hay tráfico adelante?\" (avisos de la comunidad; la app no tiene tráfico en vivo) y \"vuelve a mi posición\"."
       ]
     }
   ]
