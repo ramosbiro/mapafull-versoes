@@ -1,16 +1,37 @@
 {
   "nome": "Vrumbi",
-  "versao": "0.269.0",
-  "codigo": 522,
+  "versao": "0.270.0",
+  "codigo": 523,
   "data": "30/11/2026",
-  "tamanho": 121566257,
-  "sha256": "9dc7eec56604af307613ba330c7e35358877244b933e33f714d9407a02de0056",
-  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.269.0/Vrumbi-0.269.0.apk",
-  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.269.0/Vrumbi-relogio-0.269.0.apk",
+  "tamanho": 121570501,
+  "sha256": "4f3ba2e4a2ed25e9bf29b91dc4aa32a3d107038b302242ab4316f72d4bb47d7d",
+  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.270.0/Vrumbi-0.270.0.apk",
+  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.270.0/Vrumbi-relogio-0.270.0.apk",
   "notas": [
-    "O Vrumbi que espera no destino agora segue a perspectiva do mapa: lá longe, no horizonte da navegação 3D, aparece pequenininho e meio transparente, e vai crescendo conforme você se aproxima, até o tamanho normal na chegada. Não chama mais atenção no meio do caminho."
+    "Player de mídia: o botão ‹ de voltar para a lista de players aparece em todos os tamanhos (também encaixado no canto e compacto), e o voltar do Android sai do YouTube ou dos Arquivos para a lista, sem fechar o player.",
+    "Na tela dividida estreita, os botões de controle ficam numa linha só (encolhem juntos), sem cair para a linha de baixo.",
+    "Vídeo do YouTube e do YouTube Music no player do Vrumbi: com algo tocando num desses apps, o botão \"Ver o vídeo aqui\" traz o vídeo para o player, do mesmo ponto. Saindo pelo \"Abrir o YouTube\" do player, ao voltar ao Vrumbi o vídeo escolhido lá continua aqui sozinho. Vídeo na tela só com o carro parado."
   ],
   "versoes": [
+    {
+      "versao": "0.270.0",
+      "data": "30/11/2026",
+      "itens": [
+        "Player de mídia: o botão ‹ de voltar para a lista de players aparece em todos os tamanhos (também encaixado no canto e compacto), e o voltar do Android sai do YouTube ou dos Arquivos para a lista, sem fechar o player.",
+        "Na tela dividida estreita, os botões de controle ficam numa linha só (encolhem juntos), sem cair para a linha de baixo.",
+        "Vídeo do YouTube e do YouTube Music no player do Vrumbi: com algo tocando num desses apps, o botão \"Ver o vídeo aqui\" traz o vídeo para o player, do mesmo ponto. Saindo pelo \"Abrir o YouTube\" do player, ao voltar ao Vrumbi o vídeo escolhido lá continua aqui sozinho. Vídeo na tela só com o carro parado."
+      ],
+      "en": [
+        "Media player: the ‹ button back to the list of players shows in every size (also docked in a corner and compact), and the Android back button leaves YouTube or Files for the list without closing the player.",
+        "In a narrow split screen the control buttons stay on one line (they shrink together) instead of wrapping.",
+        "YouTube and YouTube Music video in the Vrumbi player: with something playing in one of these apps, \"Watch the video here\" brings the video to the player from the same point. Leaving through the player's \"Open YouTube\", when you come back the video you picked keeps playing here by itself. Video on screen only with the car stopped."
+      ],
+      "es": [
+        "Reproductor: el botón ‹ para volver a la lista de reproductores aparece en todos los tamaños (también anclado en una esquina y compacto), y el botón atrás de Android sale de YouTube o Archivos a la lista sin cerrar el reproductor.",
+        "En pantalla dividida estrecha, los botones de control quedan en una sola línea (se encogen juntos) en vez de bajar a la línea siguiente.",
+        "Video de YouTube y YouTube Music en el reproductor de Vrumbi: con algo sonando en una de esas apps, \"Ver el video aquí\" trae el video al reproductor desde el mismo punto. Saliendo por \"Abrir YouTube\" del reproductor, al volver el video elegido sigue aquí solo. Video en pantalla solo con el auto detenido."
+      ]
+    },
     {
       "versao": "0.269.0",
       "data": "30/11/2026",
@@ -158,19 +179,6 @@
       ],
       "es": [
         "Vrumbi: \"¿qué calle es esta?\" y \"¿cuál es el código postal aquí?\" (dirección con barrio, ciudad y código), \"¿a qué hora llego?\" (llegada y lo que falta), \"¿hay tráfico adelante?\" (avisos de la comunidad; la app no tiene tráfico en vivo) y \"vuelve a mi posición\"."
-      ]
-    },
-    {
-      "versao": "0.258.0",
-      "data": "19/11/2026",
-      "itens": [
-        "Risco para o veículo estacionado também em Chicago, São Francisco, Seattle e Nova York: ao marcar onde parou o carro, o Vrumbi diz quantos furtos de veículos e de objetos dentro deles a polícia da cidade registrou a até 300 m nos últimos 3 meses publicados."
-      ],
-      "en": [
-        "Parked-vehicle risk also in Chicago, San Francisco, Seattle and New York: when you mark where you parked, Vrumbi tells how many vehicle thefts and thefts from vehicles the city police recorded within 300 m in the last 3 published months."
-      ],
-      "es": [
-        "Riesgo para el vehículo estacionado también en Chicago, San Francisco, Seattle y Nueva York: al marcar dónde dejaste el auto, Vrumbi dice cuántos robos de vehículos y de objetos dentro de ellos registró la policía de la ciudad a menos de 300 m en los últimos 3 meses publicados."
       ]
     }
   ]
