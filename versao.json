@@ -1,16 +1,37 @@
 {
   "nome": "Vrumbi",
-  "versao": "0.276.1",
-  "codigo": 530,
+  "versao": "0.277.0",
+  "codigo": 531,
   "data": "01/12/2026",
-  "tamanho": 121592945,
-  "sha256": "7f83b2154e3f489dec95786b94efb9a5fc5728de57e441652ea62cfc6ad73bf7",
-  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.276.1/Vrumbi-0.276.1.apk",
-  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.276.1/Vrumbi-relogio-0.276.1.apk",
+  "tamanho": 121598413,
+  "sha256": "fbb14c3fd125a92755239ef6fbba73c35736dc3b0ac863d669a42a1f40541b78",
+  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.277.0/Vrumbi-0.277.0.apk",
+  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.277.0/Vrumbi-relogio-0.277.0.apk",
   "notas": [
-    "Mapas offline de mais 30 países e territórios: Trinidad e Tobago, Barbados, Granada, São Vicente e Granadinas, Santa Lúcia, Dominica, Antígua e Barbuda, Montserrat, São Cristóvão e Névis, São Martinho/São Bartolomeu/Saba/Santo Eustáquio, Anguila, Ilhas Virgens Britânicas, Aruba, Curaçao, Bonaire, Ilhas Cayman, Turks e Caicos, Bermudas, Malvinas, Guernsey e Jersey, Ilha de Man, Svalbard, Polinésia Francesa, Pitcairn, Tokelau, Wallis e Futuna, Ilha Christmas, Ilhas Cocos, Guam e Marianas do Norte e Samoa Americana -- 217 países e territórios no total."
+    "GeoSampa dentro das nossas camadas: a guia separada saiu. Ligar Hospitais, UBS, escolas, bombeiros, bibliotecas, museus, parques, terminais, ciclovias e outros já traz junto o que a Prefeitura de SP publica -- com o nosso ícone e sem repetir: onde a fonte oficial nossa (CNES, escolas, cadastro da PM) já tem o lugar, fica o oficial; o GeoSampa só completa (ex.: dos 98 hospitais dele, 69 eram repetidos). Escolas do GeoSampa separadas em estaduais e municipais.",
+    "O que só a Prefeitura publica entra no assunto que combina (Saúde e Educação em Serviços públicos; Trânsito, Bicicleta e Zona Azul em Mobilidade; Cultura em Comércio e lazer; Alagamento e meio ambiente em Riscos) e um assunto novo, Cidade e urbanismo (zoneamento, habitação, infraestrutura, limpeza e ecopontos, chamados do SP156 como buracos, poda e lixo). Aparece só em São Paulo. Saíram as camadas que repetiam as nossas oficiais (áreas de risco, limites da PM e da Polícia Civil, metrô, trem e ônibus).",
+    "Mapas offline: cada mapa mostra as fontes oficiais que vêm junto (OpenStreetMap, BRouter, Overture, geoBoundaries; no Brasil IBGE, Receita Federal e ANP; no mapa de SP o GeoSampa; em cada país o seu cadastro oficial de empresas, como SIRENE na França e DENUE no México)."
   ],
   "versoes": [
+    {
+      "versao": "0.277.0",
+      "data": "01/12/2026",
+      "itens": [
+        "GeoSampa dentro das nossas camadas: a guia separada saiu. Ligar Hospitais, UBS, escolas, bombeiros, bibliotecas, museus, parques, terminais, ciclovias e outros já traz junto o que a Prefeitura de SP publica -- com o nosso ícone e sem repetir: onde a fonte oficial nossa (CNES, escolas, cadastro da PM) já tem o lugar, fica o oficial; o GeoSampa só completa (ex.: dos 98 hospitais dele, 69 eram repetidos). Escolas do GeoSampa separadas em estaduais e municipais.",
+        "O que só a Prefeitura publica entra no assunto que combina (Saúde e Educação em Serviços públicos; Trânsito, Bicicleta e Zona Azul em Mobilidade; Cultura em Comércio e lazer; Alagamento e meio ambiente em Riscos) e um assunto novo, Cidade e urbanismo (zoneamento, habitação, infraestrutura, limpeza e ecopontos, chamados do SP156 como buracos, poda e lixo). Aparece só em São Paulo. Saíram as camadas que repetiam as nossas oficiais (áreas de risco, limites da PM e da Polícia Civil, metrô, trem e ônibus).",
+        "Mapas offline: cada mapa mostra as fontes oficiais que vêm junto (OpenStreetMap, BRouter, Overture, geoBoundaries; no Brasil IBGE, Receita Federal e ANP; no mapa de SP o GeoSampa; em cada país o seu cadastro oficial de empresas, como SIRENE na França e DENUE no México)."
+      ],
+      "en": [
+        "GeoSampa inside our layers: the separate tab is gone. Turning on Hospitals, health units, schools, fire stations, libraries, museums, parks, terminals, bike lanes and more already brings what São Paulo City Hall publishes -- with our icon and no duplicates: where our official source (CNES, schools, police registry) already has the place, the official one stays; GeoSampa only fills gaps (e.g. 69 of its 98 hospitals were duplicates).",
+        "What only the City Hall publishes goes into the matching topic, plus a new topic, City and urban planning (zoning, housing, infrastructure, cleaning and drop-off points, SP156 requests such as potholes, tree pruning and garbage). Shown only in São Paulo. Layers duplicating our official ones were removed.",
+        "Offline maps: each map shows the official sources that come with it (OpenStreetMap, BRouter, Overture, geoBoundaries; in Brazil IBGE, Federal Revenue and ANP; GeoSampa with the São Paulo map; each country's official business registry, such as SIRENE in France and DENUE in Mexico)."
+      ],
+      "es": [
+        "GeoSampa dentro de nuestras capas: se quitó la pestaña separada. Encender Hospitales, UBS, escuelas, bomberos, bibliotecas, museos, parques, terminales, ciclovías y otros ya trae lo que publica la Municipalidad de SP -- con nuestro ícono y sin repetir: donde nuestra fuente oficial (CNES, escuelas, registro de la PM) ya tiene el lugar, queda el oficial; GeoSampa solo completa (ej.: de sus 98 hospitales, 69 eran repetidos).",
+        "Lo que solo publica la Municipalidad va al tema que corresponde y a un tema nuevo, Ciudad y urbanismo (zonificación, vivienda, infraestructura, limpieza y ecopuntos, reclamos del SP156 como baches, poda y basura). Aparece solo en São Paulo. Se quitaron las capas que repetían nuestras oficiales.",
+        "Mapas sin conexión: cada mapa muestra las fuentes oficiales que trae (OpenStreetMap, BRouter, Overture, geoBoundaries; en Brasil IBGE, Receita Federal y ANP; GeoSampa con el mapa de SP; en cada país su registro oficial de empresas, como SIRENE en Francia y DENUE en México)."
+      ]
+    },
     {
       "versao": "0.276.1",
       "data": "01/12/2026",
@@ -179,19 +200,6 @@
       ],
       "es": [
         "Rutas sin internet: Vrumbi ahora calcula y recalcula la ruta en el propio celular cuando se pierde la señal (zona rural, túnel, carretera). Con Wi-Fi descarga solo el mapa de rutas de la zona donde estás (unos 52 MB para la región de São Paulo) y, al iniciar un viaje con Wi-Fi, los de la ruta. En Mapas sin conexión > Rutas sin internet puedes descargarlos o borrarlos. Las instrucciones usan el nombre de la calle que aparece en el mapa."
-      ]
-    },
-    {
-      "versao": "0.266.0",
-      "data": "29/11/2026",
-      "itens": [
-        "O Vrumbi aprende os seus caminhos: ao chegar ao destino, ele guarda por onde você passou de verdade (só no seu celular). Na próxima rota para o mesmo lugar, saindo da mesma região, o \"seu caminho\" aparece e vem primeiro quando não é muito mais demorado. Desviou e foi por outro? Da próxima vez ele já sabe. O recálculo no meio da viagem também tenta voltar para o seu caminho."
-      ],
-      "en": [
-        "Vrumbi learns your routes: when you arrive, it keeps where you actually drove (only on your phone). Next time to the same place from the same area, \"your usual route\" shows up and comes first when it is not much slower. Took another way? Next time it knows. Rerouting mid-trip also tries to get back to your usual way."
-      ],
-      "es": [
-        "Vrumbi aprende tus caminos: al llegar al destino guarda por dónde pasaste de verdad (solo en tu celular). La próxima ruta al mismo lugar, desde la misma zona, muestra \"tu camino de siempre\" primero cuando no es mucho más lento. ¿Te desviaste por otro? La próxima vez ya lo sabe. El recálculo en el viaje también intenta volver a tu camino."
       ]
     }
   ]
