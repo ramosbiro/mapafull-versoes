@@ -1,16 +1,29 @@
 {
   "nome": "Vrumbi",
-  "versao": "0.275.0",
-  "codigo": 528,
-  "data": "30/11/2026",
-  "tamanho": 121590793,
-  "sha256": "bbda9f29b2d09c996412888e6f871586272b8891f7226473942a5d4e98496475",
-  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.275.0/Vrumbi-0.275.0.apk",
-  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.275.0/Vrumbi-relogio-0.275.0.apk",
+  "versao": "0.276.0",
+  "codigo": 529,
+  "data": "01/12/2026",
+  "tamanho": 121592365,
+  "sha256": "9a5ffa6f2f561eb773da73a75bdef137d6f004ed8841cc8a065d127e8116facc",
+  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.276.0/Vrumbi-0.276.0.apk",
+  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.276.0/Vrumbi-relogio-0.276.0.apk",
   "notas": [
-    "GeoSampa sem o quadriculado: as camadas que a Prefeitura publica a partir de grades (Faixa Não Edificável, Carta Geotécnica, Massa d'Água, Represa, Cadernos de Drenagem, Mananciais Billings e as Manchas de Inundação de 5, 25 e 100 anos) foram suavizadas -- bordas lisas e, nas manchas de inundação, os milhares de quadradinhos viraram uma mancha só. Os arquivos ficaram até 5 vezes menores."
+    "Todo país igual ao Brasil no mapa offline: além do mapa, das rotas e das divisas, o pacote de qualquer país (e de cada estado do Brasil) traz os lugares (comércio, serviços), os cadastros de empresas que existem lá (CNPJ no Brasil; França, México, Reino Unido, Canadá, Chile, Japão e outros) e os centros comerciais da área -- a busca e o \"o que tem aqui\" funcionam sem internet. Mapas baixados antes completam sozinhos no Wi-Fi."
   ],
   "versoes": [
+    {
+      "versao": "0.276.0",
+      "data": "01/12/2026",
+      "itens": [
+        "Todo país igual ao Brasil no mapa offline: além do mapa, das rotas e das divisas, o pacote de qualquer país (e de cada estado do Brasil) traz os lugares (comércio, serviços), os cadastros de empresas que existem lá (CNPJ no Brasil; França, México, Reino Unido, Canadá, Chile, Japão e outros) e os centros comerciais da área -- a busca e o \"o que tem aqui\" funcionam sem internet. Mapas baixados antes completam sozinhos no Wi-Fi."
+      ],
+      "en": [
+        "Every country like Brazil in the offline map: besides the map, routes and borders, the package of any country (and each Brazilian state) brings the places (shops, services), the business registries available there (CNPJ in Brazil; France, Mexico, UK, Canada, Chile, Japan and others) and the shopping centers of the area -- search and \"what is here\" work offline. Maps downloaded before complete by themselves on Wi-Fi."
+      ],
+      "es": [
+        "Todo país igual que Brasil en el mapa sin conexión: además del mapa, las rutas y los límites, el paquete de cualquier país (y de cada estado de Brasil) trae los lugares (comercios, servicios), los registros de empresas que existen allí (CNPJ en Brasil; Francia, México, Reino Unido, Canadá, Chile, Japón y otros) y los centros comerciales de la zona -- la búsqueda y el \"qué hay aquí\" funcionan sin internet. Los mapas descargados antes se completan solos con Wi-Fi."
+      ]
+    },
     {
       "versao": "0.275.0",
       "data": "30/11/2026",
@@ -182,22 +195,6 @@
       "es": [
         "Ruta más rápida durante el viaje: cada 2,5 min Vrumbi revisa si hay un camino mejor al destino y, ganando al menos 2 minutos, muestra \"Ruta más rápida: N min menos\" con el botón Cambiar -- tú decides.",
         "Sin señal al calcular la ruta (zona rural): en vez de \"Failed to fetch\", Vrumbi avisa y reintenta solo en cuanto vuelve internet. El recálculo usa la primera respuesta buena y ya no muestra avisos de \"evitar en la ruta\" en medio del viaje."
-      ]
-    },
-    {
-      "versao": "0.264.0",
-      "data": "29/11/2026",
-      "itens": [
-        "Rotas que saem do bairro: as rotas agora são comparadas pela mesma régua (velocidade típica de cada tipo de via e um custo por conversão) e há uma candidata nova \"vias principais\". A recomendada (já selecionada) é a que tira você do bairro para a avenida, a estrada ou a rodovia, em vez de costurar ruas. O recálculo segue a mesma regra.",
-        "A linha azul da rota não some mais ao trocar o mapa de fundo (ao perder ou recuperar o sinal); sem sinal para recalcular, o Vrumbi avisa para seguir a linha azul de volta à rota."
-      ],
-      "en": [
-        "Routes that leave the neighborhood: routes are now compared with the same ruler (typical speed of each road type plus a cost per turn) and there is a new \"main roads\" candidate. The recommended one (preselected) takes you out to the avenue, road or highway instead of zigzagging through streets. Rerouting follows the same rule.",
-        "The blue route line no longer disappears when the map base changes (losing or regaining signal); with no signal to reroute, Vrumbi tells you to follow the blue line back."
-      ],
-      "es": [
-        "Rutas que salen del barrio: las rutas ahora se comparan con la misma regla (velocidad típica de cada tipo de vía y un costo por giro) y hay una candidata nueva \"vías principales\". La recomendada (ya elegida) te saca a la avenida, carretera o autopista en vez de zigzaguear por calles. El recálculo sigue la misma regla.",
-        "La línea azul de la ruta ya no desaparece al cambiar el mapa base (al perder o recuperar la señal); sin señal para recalcular, Vrumbi avisa que sigas la línea azul de vuelta."
       ]
     }
   ]
