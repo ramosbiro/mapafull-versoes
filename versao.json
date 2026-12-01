@@ -1,16 +1,29 @@
 {
   "nome": "Vrumbi",
-  "versao": "0.276.0",
-  "codigo": 529,
+  "versao": "0.276.1",
+  "codigo": 530,
   "data": "01/12/2026",
-  "tamanho": 121592365,
-  "sha256": "9a5ffa6f2f561eb773da73a75bdef137d6f004ed8841cc8a065d127e8116facc",
-  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.276.0/Vrumbi-0.276.0.apk",
-  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.276.0/Vrumbi-relogio-0.276.0.apk",
+  "tamanho": 121592945,
+  "sha256": "7f83b2154e3f489dec95786b94efb9a5fc5728de57e441652ea62cfc6ad73bf7",
+  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.276.1/Vrumbi-0.276.1.apk",
+  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.276.1/Vrumbi-relogio-0.276.1.apk",
   "notas": [
-    "Todo país igual ao Brasil no mapa offline: além do mapa, das rotas e das divisas, o pacote de qualquer país (e de cada estado do Brasil) traz os lugares (comércio, serviços), os cadastros de empresas que existem lá (CNPJ no Brasil; França, México, Reino Unido, Canadá, Chile, Japão e outros) e os centros comerciais da área -- a busca e o \"o que tem aqui\" funcionam sem internet. Mapas baixados antes completam sozinhos no Wi-Fi."
+    "Mapas offline de mais 30 países e territórios: Trinidad e Tobago, Barbados, Granada, São Vicente e Granadinas, Santa Lúcia, Dominica, Antígua e Barbuda, Montserrat, São Cristóvão e Névis, São Martinho/São Bartolomeu/Saba/Santo Eustáquio, Anguila, Ilhas Virgens Britânicas, Aruba, Curaçao, Bonaire, Ilhas Cayman, Turks e Caicos, Bermudas, Malvinas, Guernsey e Jersey, Ilha de Man, Svalbard, Polinésia Francesa, Pitcairn, Tokelau, Wallis e Futuna, Ilha Christmas, Ilhas Cocos, Guam e Marianas do Norte e Samoa Americana -- 217 países e territórios no total."
   ],
   "versoes": [
+    {
+      "versao": "0.276.1",
+      "data": "01/12/2026",
+      "itens": [
+        "Mapas offline de mais 30 países e territórios: Trinidad e Tobago, Barbados, Granada, São Vicente e Granadinas, Santa Lúcia, Dominica, Antígua e Barbuda, Montserrat, São Cristóvão e Névis, São Martinho/São Bartolomeu/Saba/Santo Eustáquio, Anguila, Ilhas Virgens Britânicas, Aruba, Curaçao, Bonaire, Ilhas Cayman, Turks e Caicos, Bermudas, Malvinas, Guernsey e Jersey, Ilha de Man, Svalbard, Polinésia Francesa, Pitcairn, Tokelau, Wallis e Futuna, Ilha Christmas, Ilhas Cocos, Guam e Marianas do Norte e Samoa Americana -- 217 países e territórios no total."
+      ],
+      "en": [
+        "Offline maps for 30 more countries and territories, including Trinidad and Tobago, Barbados, the Lesser Antilles, Aruba, Curaçao, Bonaire, Cayman, Turks and Caicos, Bermuda, Falklands, Channel Islands, Isle of Man, Svalbard, French Polynesia, Guam and American Samoa -- 217 countries and territories in total."
+      ],
+      "es": [
+        "Mapas sin conexión de 30 países y territorios más, entre ellos Trinidad y Tobago, Barbados, las Antillas Menores, Aruba, Curazao, Bonaire, Caimán, Turcas y Caicos, Bermudas, Malvinas, Islas del Canal, Isla de Man, Svalbard, Polinesia Francesa, Guam y Samoa Americana -- 217 países y territorios en total."
+      ]
+    },
     {
       "versao": "0.276.0",
       "data": "01/12/2026",
@@ -179,22 +192,6 @@
       ],
       "es": [
         "Vrumbi aprende tus caminos: al llegar al destino guarda por dónde pasaste de verdad (solo en tu celular). La próxima ruta al mismo lugar, desde la misma zona, muestra \"tu camino de siempre\" primero cuando no es mucho más lento. ¿Te desviaste por otro? La próxima vez ya lo sabe. El recálculo en el viaje también intenta volver a tu camino."
-      ]
-    },
-    {
-      "versao": "0.265.0",
-      "data": "29/11/2026",
-      "itens": [
-        "Rota mais rápida durante a viagem: a cada 2,5 min o Vrumbi confere se há caminho melhor daqui ao destino e, ganhando pelo menos 2 minutos, mostra \"Rota mais rápida: N min a menos\" com o botão Trocar -- a troca é sua.",
-        "Sem sinal na hora de calcular a rota (zona rural): em vez de \"Failed to fetch\", o Vrumbi avisa e tenta de novo sozinho assim que a internet voltar. O recálculo usa a primeira resposta boa (não espera todos os servidores) e não mostra mais avisos do \"evitar na rota\" no meio da viagem."
-      ],
-      "en": [
-        "Faster route while driving: every 2.5 min Vrumbi checks for a better way to the destination and, saving at least 2 minutes, shows \"Faster route: N min less\" with a Switch button -- your call.",
-        "No signal when calculating the route (rural areas): instead of \"Failed to fetch\", Vrumbi says so and retries on its own as soon as the internet is back. Rerouting uses the first good answer and no longer shows \"avoid on route\" notices mid-trip."
-      ],
-      "es": [
-        "Ruta más rápida durante el viaje: cada 2,5 min Vrumbi revisa si hay un camino mejor al destino y, ganando al menos 2 minutos, muestra \"Ruta más rápida: N min menos\" con el botón Cambiar -- tú decides.",
-        "Sin señal al calcular la ruta (zona rural): en vez de \"Failed to fetch\", Vrumbi avisa y reintenta solo en cuanto vuelve internet. El recálculo usa la primera respuesta buena y ya no muestra avisos de \"evitar en la ruta\" en medio del viaje."
       ]
     }
   ]
