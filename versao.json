@@ -1,16 +1,37 @@
 {
   "nome": "Vrumbi",
-  "versao": "0.278.0",
-  "codigo": 532,
+  "versao": "0.278.1",
+  "codigo": 533,
   "data": "02/12/2026",
-  "tamanho": 121599157,
-  "sha256": "619f17bc7349e875db63929409708642514e6487400f2cd7cf683cf10e5d308f",
-  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.278.0/Vrumbi-0.278.0.apk",
-  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.278.0/Vrumbi-relogio-0.278.0.apk",
+  "tamanho": 121604889,
+  "sha256": "33f7d58339f50bd80b6f9a799d85a63d6d5cd3a6f311e269d56252f5f177b92a",
+  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.278.1/Vrumbi-0.278.1.apk",
+  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.278.1/Vrumbi-relogio-0.278.1.apk",
   "notas": [
-    "Janelas com uma barra de título só: no player e nas mensagens (quando encaixados ao lado do mapa, em pé ou deitado), os botões da janela ficam na mesma linha do título, no canto direito -- acabou a barra vazia só com os botões em cima da barra do título."
+    "Clima: quando o radar vê a chuva chegando antes do que a previsão diz, o quadro \"Chuva nas próximas 2 horas\" segue o radar (o medido vale mais que o previsto) -- acabou o \"chegando em ~5 min\" com \"chuva a partir das 23:15\" logo abaixo.",
+    "Mapas offline: o texto do fim da lista agora diz o que vem em cada mapa (rotas sem internet, endereços, lugares e divisas) e o título do catálogo ficou \"Adicionar mapas offline\", igual ao resto.",
+    "Camadas: todos os cartões contam do mesmo jeito (\"1 de 1 ligados\")."
   ],
   "versoes": [
+    {
+      "versao": "0.278.1",
+      "data": "02/12/2026",
+      "itens": [
+        "Clima: quando o radar vê a chuva chegando antes do que a previsão diz, o quadro \"Chuva nas próximas 2 horas\" segue o radar (o medido vale mais que o previsto) -- acabou o \"chegando em ~5 min\" com \"chuva a partir das 23:15\" logo abaixo.",
+        "Mapas offline: o texto do fim da lista agora diz o que vem em cada mapa (rotas sem internet, endereços, lugares e divisas) e o título do catálogo ficou \"Adicionar mapas offline\", igual ao resto.",
+        "Camadas: todos os cartões contam do mesmo jeito (\"1 de 1 ligados\")."
+      ],
+      "en": [
+        "Weather: when the radar sees rain arriving earlier than the forecast says, the \"Rain in the next 2 hours\" panel follows the radar (measured beats forecast).",
+        "Offline maps: the note at the end of the list now says what each map brings (offline routes, addresses, places and borders), and the catalog title matches the rest.",
+        "Layers: every card counts the same way (\"1 of 1 on\")."
+      ],
+      "es": [
+        "Clima: cuando el radar ve la lluvia llegando antes de lo que dice el pronóstico, el cuadro \"Lluvia en las próximas 2 horas\" sigue al radar (lo medido vale más que lo previsto).",
+        "Mapas sin conexión: el texto al final de la lista ahora dice qué trae cada mapa (rutas sin internet, direcciones, lugares y límites) y el título del catálogo quedó igual al resto.",
+        "Capas: todas las tarjetas cuentan igual (\"1 de 1 activos\")."
+      ]
+    },
     {
       "versao": "0.278.0",
       "data": "02/12/2026",
@@ -185,19 +206,6 @@
       ],
       "es": [
         "El Vrumbi que espera en el destino ahora sigue la perspectiva del mapa: a lo lejos, en el horizonte de la navegación 3D, aparece pequeñito y semitransparente, y crece a medida que te acercas, hasta el tamaño normal al llegar. Ya no llama la atención en medio del camino."
-      ]
-    },
-    {
-      "versao": "0.268.0",
-      "data": "29/11/2026",
-      "itens": [
-        "Rotas sem internet dentro do mapa offline: baixou o mapa de um estado ou de um país, as rotas sem internet daquela área vêm junto, no mesmo download e na mesma barra (o tamanho mostrado já soma as duas). Não há mais nada para baixar à parte. Apagou o mapa, as rotas dele saem junto. Os mapas baixados antes completam as rotas sozinhos no Wi-Fi."
-      ],
-      "en": [
-        "Offline routes inside the offline map: download the map of a state or a country and its offline routes come along, in the same download and the same progress bar (the size shown already adds both). Nothing else to download separately. Delete the map and its routes go too. Maps downloaded before complete their routes by themselves on Wi-Fi."
-      ],
-      "es": [
-        "Rutas sin internet dentro del mapa sin conexión: al descargar el mapa de un estado o de un país, las rutas sin internet de esa zona vienen juntas, en la misma descarga y la misma barra (el tamaño mostrado ya suma las dos). No hay nada más que descargar aparte. Al borrar el mapa, sus rutas también se van. Los mapas descargados antes completan sus rutas solos con Wi-Fi."
       ]
     }
   ]
