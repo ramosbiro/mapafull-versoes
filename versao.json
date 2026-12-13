@@ -1,16 +1,29 @@
 {
   "nome": "Vrumbi",
-  "versao": "0.278.2",
-  "codigo": 534,
-  "data": "02/12/2026",
-  "tamanho": 121606385,
-  "sha256": "6bab36ec0076de5dcaf28234f0f65e802b0ba92c01ee726e8ba5b63d305f645e",
-  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.278.2/Vrumbi-0.278.2.apk",
-  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.278.2/Vrumbi-relogio-0.278.2.apk",
+  "versao": "0.279.0",
+  "codigo": 535,
+  "data": "13/12/2026",
+  "tamanho": 121614321,
+  "sha256": "9b903b2de7b54b1104f3de90385f666dfa13391246441993b88e5641080c7bc1",
+  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.279.0/Vrumbi-0.279.0.apk",
+  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.279.0/Vrumbi-relogio-0.279.0.apk",
   "notas": [
-    "Clima: a fala do Vrumbi também segue o radar -- com chuva vista chegando, ele avisa \"o radar vê chuva chegando em ~N min\" em vez da hora da previsão; e o \"chegando em ~N min\" desconta a idade da imagem do radar."
+    "Apagar o que você enviou: em Configurações > Central de backup, \"Apagar o que enviei\" tira do servidor do Vrumbi tudo o que este celular mandou -- alertas (e os votos que eles receberam), votos, avaliações, fotos, sugestões e pedidos de dono. Pede confirmação; o que está guardado no celular não muda."
   ],
   "versoes": [
+    {
+      "versao": "0.279.0",
+      "data": "13/12/2026",
+      "itens": [
+        "Apagar o que você enviou: em Configurações > Central de backup, \"Apagar o que enviei\" tira do servidor do Vrumbi tudo o que este celular mandou -- alertas (e os votos que eles receberam), votos, avaliações, fotos, sugestões e pedidos de dono. Pede confirmação; o que está guardado no celular não muda."
+      ],
+      "en": [
+        "Delete what you sent: in Settings > Backup center, \"Delete what I sent\" removes from the Vrumbi server everything this phone sent -- alerts (and their votes), votes, reviews, photos, suggestions and owner requests. It asks for confirmation; what is stored on the phone does not change."
+      ],
+      "es": [
+        "Borrar lo que enviaste: en Configuración > Central de copias, \"Borrar lo que envié\" quita del servidor de Vrumbi todo lo que este teléfono mandó -- alertas (y sus votos), votos, reseñas, fotos, sugerencias y solicitudes de dueño. Pide confirmación; lo guardado en el teléfono no cambia."
+      ]
+    },
     {
       "versao": "0.278.2",
       "data": "02/12/2026",
@@ -185,25 +198,6 @@
         "Reproductor compacto abajo: ahora con todos los botones (anterior, -10 s, reproducir/pausar, +10 s, siguiente y detener) y el botón del video cuando la música viene de YouTube o YouTube Music.",
         "Al desplazar la cola de canciones, la portada se achica y la barra y los botones quedan fijos arriba; la lista se desplaza libre debajo. Al volver al inicio, el reproductor vuelve a su tamaño normal.",
         "Puntos del mapa en perspectiva: con el mapa inclinado, favoritos, radares, íconos de lugares, alertas y el pin del lugar se achican con la distancia y ya no aparecen en el cielo sobre el horizonte."
-      ]
-    },
-    {
-      "versao": "0.270.0",
-      "data": "30/11/2026",
-      "itens": [
-        "Player de mídia: o botão ‹ de voltar para a lista de players aparece em todos os tamanhos (também encaixado no canto e compacto), e o voltar do Android sai do YouTube ou dos Arquivos para a lista, sem fechar o player.",
-        "Na tela dividida estreita, os botões de controle ficam numa linha só (encolhem juntos), sem cair para a linha de baixo.",
-        "Vídeo do YouTube e do YouTube Music no player do Vrumbi: com algo tocando num desses apps, o botão \"Ver o vídeo aqui\" traz o vídeo para o player, do mesmo ponto. Saindo pelo \"Abrir o YouTube\" do player, ao voltar ao Vrumbi o vídeo escolhido lá continua aqui sozinho. Vídeo na tela só com o carro parado."
-      ],
-      "en": [
-        "Media player: the ‹ button back to the list of players shows in every size (also docked in a corner and compact), and the Android back button leaves YouTube or Files for the list without closing the player.",
-        "In a narrow split screen the control buttons stay on one line (they shrink together) instead of wrapping.",
-        "YouTube and YouTube Music video in the Vrumbi player: with something playing in one of these apps, \"Watch the video here\" brings the video to the player from the same point. Leaving through the player's \"Open YouTube\", when you come back the video you picked keeps playing here by itself. Video on screen only with the car stopped."
-      ],
-      "es": [
-        "Reproductor: el botón ‹ para volver a la lista de reproductores aparece en todos los tamaños (también anclado en una esquina y compacto), y el botón atrás de Android sale de YouTube o Archivos a la lista sin cerrar el reproductor.",
-        "En pantalla dividida estrecha, los botones de control quedan en una sola línea (se encogen juntos) en vez de bajar a la línea siguiente.",
-        "Video de YouTube y YouTube Music en el reproductor de Vrumbi: con algo sonando en una de esas apps, \"Ver el video aquí\" trae el video al reproductor desde el mismo punto. Saliendo por \"Abrir YouTube\" del reproductor, al volver el video elegido sigue aquí solo. Video en pantalla solo con el auto detenido."
       ]
     }
   ]
