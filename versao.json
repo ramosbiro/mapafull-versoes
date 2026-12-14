@@ -1,16 +1,45 @@
 {
   "nome": "Vrumbi",
-  "versao": "0.279.0",
-  "codigo": 535,
-  "data": "13/12/2026",
-  "tamanho": 121614321,
-  "sha256": "9b903b2de7b54b1104f3de90385f666dfa13391246441993b88e5641080c7bc1",
-  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.279.0/Vrumbi-0.279.0.apk",
-  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.279.0/Vrumbi-relogio-0.279.0.apk",
+  "versao": "0.280.0",
+  "codigo": 536,
+  "data": "14/12/2026",
+  "tamanho": 121618069,
+  "sha256": "3ad477b26fcaa1b0057ad6140f72a1e868c4d91f4bcd0ee3a55101d502eb825b",
+  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.280.0/Vrumbi-0.280.0.apk",
+  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.280.0/Vrumbi-relogio-0.280.0.apk",
   "notas": [
-    "Apagar o que você enviou: em Configurações > Central de backup, \"Apagar o que enviei\" tira do servidor do Vrumbi tudo o que este celular mandou -- alertas (e os votos que eles receberam), votos, avaliações, fotos, sugestões e pedidos de dono. Pede confirmação; o que está guardado no celular não muda."
+    "Mapa não pisca mais na estrada: com mapas baixados, cada queda ou volta do sinal trocava o mapa inteiro (online <-> baixado) e ele sumia até carregar de novo, com a rota ficando \"no nada\". Agora só troca depois de 20 s seguidos sem internet, só volta depois de 90 s de internet estável e, durante uma rota, fica nos mapas baixados até o fim dela.",
+    "Túnel de dia: o mapa escurece na hora, sem recarregar (antes trocava o estilo do mapa e piscava em branco a cada túnel ou passagem).",
+    "Widgets mais simples: o botão de widget da tela de Clima abre o widget que JÁ está na tela para editar (muda na hora; o botão de baixo agora é \"Pronto\" e não cria outro). \"Pôr outro igual na tela\" fica no fim, para quando você quiser mesmo um novo. Tocar no carrinho do Vrumbi no próprio widget abre a personalização dele.",
+    "Widget posto pela tela inicial do Android já abre a personalização dele, e os de clima nascem com os ícones realistas.",
+    "Widget de treino: o gráfico ficou um pouco mais estreito e as setas ‹ › ficam nas laterais, fora das barras."
   ],
   "versoes": [
+    {
+      "versao": "0.280.0",
+      "data": "14/12/2026",
+      "itens": [
+        "Mapa não pisca mais na estrada: com mapas baixados, cada queda ou volta do sinal trocava o mapa inteiro (online <-> baixado) e ele sumia até carregar de novo, com a rota ficando \"no nada\". Agora só troca depois de 20 s seguidos sem internet, só volta depois de 90 s de internet estável e, durante uma rota, fica nos mapas baixados até o fim dela.",
+        "Túnel de dia: o mapa escurece na hora, sem recarregar (antes trocava o estilo do mapa e piscava em branco a cada túnel ou passagem).",
+        "Widgets mais simples: o botão de widget da tela de Clima abre o widget que JÁ está na tela para editar (muda na hora; o botão de baixo agora é \"Pronto\" e não cria outro). \"Pôr outro igual na tela\" fica no fim, para quando você quiser mesmo um novo. Tocar no carrinho do Vrumbi no próprio widget abre a personalização dele.",
+        "Widget posto pela tela inicial do Android já abre a personalização dele, e os de clima nascem com os ícones realistas.",
+        "Widget de treino: o gráfico ficou um pouco mais estreito e as setas ‹ › ficam nas laterais, fora das barras."
+      ],
+      "en": [
+        "No more map flicker on the road: with downloaded maps, every signal drop or return swapped the whole map (online <-> downloaded) and it vanished until it loaded again. Now it switches only after 20 s without internet, comes back only after 90 s of stable internet, and during a route it stays on downloaded maps until the end.",
+        "Tunnels by day: the map darkens instantly, without reloading.",
+        "Simpler widgets: the widget button in Weather opens the widget ALREADY on your screen to edit (changes apply right away; the bottom button is now \"Done\" and does not create another one). \"Add another one\" sits at the end. Tapping the little Vrumbi car on the widget opens its settings.",
+        "A widget added from the Android home screen opens its settings right away, and weather widgets start with realistic icons.",
+        "Workout widget: the chart is a little narrower and the ‹ › arrows sit at the sides, off the bars."
+      ],
+      "es": [
+        "El mapa ya no parpadea en la ruta: con mapas descargados, cada caída o regreso de la señal cambiaba el mapa entero (en línea <-> descargado) y desaparecía hasta cargar de nuevo. Ahora solo cambia tras 20 s seguidos sin internet, vuelve solo tras 90 s de internet estable y, durante una ruta, queda en los mapas descargados hasta el final.",
+        "Túneles de día: el mapa se oscurece al instante, sin recargar.",
+        "Widgets más simples: el botón de widget del Clima abre el widget que YA está en tu pantalla para editarlo (cambia al instante; el botón de abajo ahora es \"Listo\" y no crea otro). \"Poner otro igual\" queda al final. Tocar el autito de Vrumbi en el widget abre su configuración.",
+        "Un widget puesto desde la pantalla de inicio de Android abre su configuración al instante, y los de clima nacen con íconos realistas.",
+        "Widget de entrenamiento: el gráfico quedó un poco más angosto y las flechas ‹ › quedan a los lados, fuera de las barras."
+      ]
+    },
     {
       "versao": "0.279.0",
       "data": "13/12/2026",
@@ -176,28 +205,6 @@
         "Mapa sin conexión completo: al descargar el mapa de un estado o país vienen, en la misma descarga y barra, las rutas sin internet, los límites del país y, en Brasil, las gasolineras de la ANP y las direcciones y establecimientos de todos los municipios del estado (búsqueda sin internet); con el mapa de SP, las capas de GeoSampa. El tamaño mostrado ya suma todo. Los mapas descargados antes se completan solos con Wi-Fi.",
         "Reproductor compacto: la barra de la canción aparece debajo de los botones para arrastrar a otro punto.",
         "Reproductor lateral sin nada sonando: las apps quedan una debajo de otra, con ícono y nombre completo."
-      ]
-    },
-    {
-      "versao": "0.271.0",
-      "data": "30/11/2026",
-      "itens": [
-        "Tela dividida: o gerenciador da divisa (trocar de lugar, fechar) aparece exatamente em cima da borda tocada -- em pé nas bordas laterais, deitado nas de cima e de baixo -- e acompanha a borda enquanto você arrasta. Vale também com duas janelas.",
-        "Player compacto embaixo: agora com todos os botões (anterior, -10 s, tocar/pausar, +10 s, próxima e parar) e o botão do vídeo quando a música vem do YouTube ou do YouTube Music.",
-        "Rolando a fila de músicas, a capa encolhe e a barra e os botões ficam fixos no alto; a lista rola livre por baixo. Voltando ao início, o player volta ao tamanho normal.",
-        "Pontos no mapa em perspectiva: com o mapa deitado, favoritos, radares, ícones dos locais, alertas e o pino do lugar diminuem com a distância e não aparecem mais no céu, acima do horizonte."
-      ],
-      "en": [
-        "Split screen: the divider manager (swap, close) shows exactly on the border you tapped -- upright on side borders, lying on top and bottom ones -- and follows the border while you drag. Also with two windows.",
-        "Compact player at the bottom: now with every button (previous, -10 s, play/pause, +10 s, next and stop) and the video button when the music comes from YouTube or YouTube Music.",
-        "Scrolling the song queue, the cover shrinks and the bar and buttons stay pinned on top; the list scrolls freely below. Back at the top, the player returns to its normal size.",
-        "Map points in perspective: with the map tilted, favorites, speed cameras, place icons, alerts and the place pin get smaller with distance and no longer show in the sky above the horizon."
-      ],
-      "es": [
-        "Pantalla dividida: el gestor del divisor (cambiar de lugar, cerrar) aparece justo sobre el borde tocado -- vertical en los bordes laterales, horizontal arriba y abajo -- y acompaña el borde mientras arrastras. También con dos ventanas.",
-        "Reproductor compacto abajo: ahora con todos los botones (anterior, -10 s, reproducir/pausar, +10 s, siguiente y detener) y el botón del video cuando la música viene de YouTube o YouTube Music.",
-        "Al desplazar la cola de canciones, la portada se achica y la barra y los botones quedan fijos arriba; la lista se desplaza libre debajo. Al volver al inicio, el reproductor vuelve a su tamaño normal.",
-        "Puntos del mapa en perspectiva: con el mapa inclinado, favoritos, radares, íconos de lugares, alertas y el pin del lugar se achican con la distancia y ya no aparecen en el cielo sobre el horizonte."
       ]
     }
   ]
