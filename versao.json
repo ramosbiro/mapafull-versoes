@@ -1,20 +1,29 @@
 {
   "nome": "Vrumbi",
-  "versao": "0.280.0",
-  "codigo": 536,
+  "versao": "0.280.1",
+  "codigo": 537,
   "data": "14/12/2026",
-  "tamanho": 121618069,
-  "sha256": "3ad477b26fcaa1b0057ad6140f72a1e868c4d91f4bcd0ee3a55101d502eb825b",
-  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.280.0/Vrumbi-0.280.0.apk",
-  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.280.0/Vrumbi-relogio-0.280.0.apk",
+  "tamanho": 121618353,
+  "sha256": "9393fef46d0992dcefd632ae57ce702130e8c8e3d4479fe06141a8a73eaf764d",
+  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.280.1/Vrumbi-0.280.1.apk",
+  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.280.1/Vrumbi-relogio-0.280.1.apk",
   "notas": [
-    "Mapa não pisca mais na estrada: com mapas baixados, cada queda ou volta do sinal trocava o mapa inteiro (online <-> baixado) e ele sumia até carregar de novo, com a rota ficando \"no nada\". Agora só troca depois de 20 s seguidos sem internet, só volta depois de 90 s de internet estável e, durante uma rota, fica nos mapas baixados até o fim dela.",
-    "Túnel de dia: o mapa escurece na hora, sem recarregar (antes trocava o estilo do mapa e piscava em branco a cada túnel ou passagem).",
-    "Widgets mais simples: o botão de widget da tela de Clima abre o widget que JÁ está na tela para editar (muda na hora; o botão de baixo agora é \"Pronto\" e não cria outro). \"Pôr outro igual na tela\" fica no fim, para quando você quiser mesmo um novo. Tocar no carrinho do Vrumbi no próprio widget abre a personalização dele.",
-    "Widget posto pela tela inicial do Android já abre a personalização dele, e os de clima nascem com os ícones realistas.",
-    "Widget de treino: o gráfico ficou um pouco mais estreito e as setas ‹ › ficam nas laterais, fora das barras."
+    "Microfone: com fone ou carro conectado por Bluetooth, o Vrumbi agora ouve sempre pelo microfone do próprio celular (\"Ei, Vrumbi\", conversa e áudio de resposta das mensagens). A voz do Vrumbi e a música continuam saindo pelo Bluetooth."
   ],
   "versoes": [
+    {
+      "versao": "0.280.1",
+      "data": "14/12/2026",
+      "itens": [
+        "Microfone: com fone ou carro conectado por Bluetooth, o Vrumbi agora ouve sempre pelo microfone do próprio celular (\"Ei, Vrumbi\", conversa e áudio de resposta das mensagens). A voz do Vrumbi e a música continuam saindo pelo Bluetooth."
+      ],
+      "en": [
+        "Microphone: with Bluetooth headphones or car connected, Vrumbi now always listens through the phone's own microphone (\"Hey, Vrumbi\", conversation and voice replies). Vrumbi's voice and music still play over Bluetooth."
+      ],
+      "es": [
+        "Micrófono: con auriculares o auto conectados por Bluetooth, Vrumbi ahora siempre escucha por el micrófono del propio teléfono (\"Hey, Vrumbi\", conversación y respuestas de audio). La voz de Vrumbi y la música siguen saliendo por Bluetooth."
+      ]
+    },
     {
       "versao": "0.280.0",
       "data": "14/12/2026",
@@ -183,28 +192,6 @@
       "es": [
         "Gasolineras en una sola tarjeta (Capas y lugares): las de la ANP con su nota de 0 a 5 (Brasil, sin internet) junto con las que no están en la ANP -- del mapa colaborativo y de la base de lugares de la app (también en otros países). La misma gasolinera en ambas fuentes aparece una vez, con la nota de la ANP. Con filtro de nota quedan solo las de la ANP. Se quitó el ítem de Servicios; decir \"muestra las gasolineras\" enciende la tarjeta.",
         "El interruptor de gasolineras enciende al instante (antes esperaba abrir el archivo de la ANP) y los puntos \"con internet, de cerca\" reintentan cuando los servidores públicos están llenos."
-      ]
-    },
-    {
-      "versao": "0.272.0",
-      "data": "30/11/2026",
-      "itens": [
-        "Camadas e locais: as chaves de grupo e de assunto (como Área de risco, Análise criminal e Riscos e análise) mudam na hora do toque; antes só viravam depois de carregar tudo e um segundo toque desligava. Cada camada mostra \"carregando…\" e, se não der para carregar, a chave volta e o item avisa. Todas as 123 chaves da tela foram conferidas.",
-        "Mapa offline completo: baixou o mapa de um estado ou país, vêm junto, no mesmo download e na mesma barra, as rotas sem internet, as divisas do país, e no Brasil os postos da ANP e os endereços e estabelecimentos de todos os municípios do estado (busca sem internet); no mapa de SP, as camadas do GeoSampa. O tamanho mostrado já soma tudo. Mapas baixados antes completam sozinhos no Wi-Fi.",
-        "Player compacto: a barra da música aparece embaixo dos botões para arrastar e mudar o ponto da música.",
-        "Player na lateral sem nada tocando: os apps ficam um embaixo do outro, com o ícone e o nome inteiro."
-      ],
-      "en": [
-        "Layers and places: group and topic switches (like Risk areas, Crime analysis and Risks and analysis) now flip on tap; before they only flipped after everything loaded and a second tap turned them off. Each layer shows \"loading…\" and, if it cannot load, the switch goes back and the item says so. All 123 switches were checked.",
-        "Complete offline map: download the map of a state or country and it brings, in the same download and progress bar, offline routes, the country borders and, in Brazil, ANP gas stations and the addresses and places of every municipality of the state (offline search); with the São Paulo map, the GeoSampa layers. The size shown already adds everything. Maps downloaded before complete by themselves on Wi-Fi.",
-        "Compact player: the song bar shows below the buttons so you can drag to another point of the song.",
-        "Side player with nothing playing: apps are listed one below the other, with icon and full name."
-      ],
-      "es": [
-        "Capas y lugares: los interruptores de grupo y de tema (como Área de riesgo, Análisis criminal y Riesgos y análisis) cambian al tocar; antes solo cambiaban tras cargar todo y un segundo toque los apagaba. Cada capa muestra \"cargando…\" y, si no puede cargar, el interruptor vuelve y el ítem avisa. Se revisaron los 123 interruptores.",
-        "Mapa sin conexión completo: al descargar el mapa de un estado o país vienen, en la misma descarga y barra, las rutas sin internet, los límites del país y, en Brasil, las gasolineras de la ANP y las direcciones y establecimientos de todos los municipios del estado (búsqueda sin internet); con el mapa de SP, las capas de GeoSampa. El tamaño mostrado ya suma todo. Los mapas descargados antes se completan solos con Wi-Fi.",
-        "Reproductor compacto: la barra de la canción aparece debajo de los botones para arrastrar a otro punto.",
-        "Reproductor lateral sin nada sonando: las apps quedan una debajo de otra, con ícono y nombre completo."
       ]
     }
   ]
