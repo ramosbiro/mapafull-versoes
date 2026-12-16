@@ -1,16 +1,41 @@
 {
   "nome": "Vrumbi",
-  "versao": "0.281.0",
-  "codigo": 538,
+  "versao": "0.282.0",
+  "codigo": 539,
   "data": "15/12/2026",
-  "tamanho": 121622300,
-  "sha256": "14c07662f677c864998260aa1ac823771eff6e2bcf0c640615dd2616af1024c0",
-  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.281.0/Vrumbi-0.281.0.apk",
-  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.281.0/Vrumbi-relogio-0.281.0.apk",
+  "tamanho": 124807633,
+  "sha256": "ada52bd6f90c755a8643c6986173a476e069d60a4a568d413509ff53e5e5b6ec",
+  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.282.0/Vrumbi-0.282.0.apk",
+  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.282.0/Vrumbi-relogio-0.282.0.apk",
   "notas": [
-    "Chuva no céu do mapa refeita: antes era o mesmo desenho repetido em quadradinhos, descendo tudo igual. Agora cada gota cai por conta própria, em lugar, tamanho e velocidade sorteados, com vento que muda, e vai da garoa ao temporal conforme o tempo de agora. A neve e os relâmpagos também deixaram de se repetir."
+    "Mapa sem internet de verdade: com sinal fraco (o celular mostra 4G ou 5G, mas nada chega), o mapa ficava preto esperando. Agora o mapa baixado vem sempre primeiro, com ou sem sinal, e a internet só completa o que você não baixou.",
+    "O mapa não troca mais entre \"da internet\" e \"baixado\": é um só, e por isso não some nem pisca quando o sinal oscila.",
+    "Sem internet, o mapa agora mostra os nomes das ruas e lugares (as letras passaram a vir dentro do app, nos alfabetos do mundo), e o cartão de onde você está lê a rua do próprio mapa.",
+    "Rotas: o Vrumbi confere se a internet responde antes de esperar os servidores. Sem resposta, calcula no próprio celular."
   ],
   "versoes": [
+    {
+      "versao": "0.282.0",
+      "data": "15/12/2026",
+      "itens": [
+        "Mapa sem internet de verdade: com sinal fraco (o celular mostra 4G ou 5G, mas nada chega), o mapa ficava preto esperando. Agora o mapa baixado vem sempre primeiro, com ou sem sinal, e a internet só completa o que você não baixou.",
+        "O mapa não troca mais entre \"da internet\" e \"baixado\": é um só, e por isso não some nem pisca quando o sinal oscila.",
+        "Sem internet, o mapa agora mostra os nomes das ruas e lugares (as letras passaram a vir dentro do app, nos alfabetos do mundo), e o cartão de onde você está lê a rua do próprio mapa.",
+        "Rotas: o Vrumbi confere se a internet responde antes de esperar os servidores. Sem resposta, calcula no próprio celular."
+      ],
+      "en": [
+        "Truly offline map: with a weak signal (the phone shows 4G or 5G but nothing arrives), the map stayed black, waiting. Now the downloaded map always comes first, with or without signal, and the internet only fills in what you have not downloaded.",
+        "The map no longer switches between \"online\" and \"downloaded\": it is a single map, so it does not vanish or flicker when the signal drops.",
+        "Without internet, the map now shows street and place names (the lettering ships with the app, for the world's alphabets), and the card with your location reads the street from the map itself.",
+        "Routes: Vrumbi checks whether the internet answers before waiting for the servers. With no answer, it works out the route on the phone."
+      ],
+      "es": [
+        "Mapa sin internet de verdad: con señal débil (el teléfono muestra 4G o 5G, pero no llega nada), el mapa quedaba negro, esperando. Ahora el mapa descargado viene siempre primero, con o sin señal, e internet solo completa lo que no descargaste.",
+        "El mapa ya no cambia entre \"en línea\" y \"descargado\": es uno solo, y por eso no desaparece ni parpadea cuando la señal oscila.",
+        "Sin internet, el mapa ahora muestra los nombres de calles y lugares (las letras vienen dentro de la app, en los alfabetos del mundo), y la tarjeta de dónde estás lee la calle del propio mapa.",
+        "Rutas: Vrumbi comprueba si internet responde antes de esperar a los servidores. Sin respuesta, calcula en el propio teléfono."
+      ]
+    },
     {
       "versao": "0.281.0",
       "data": "15/12/2026",
@@ -176,19 +201,6 @@
       ],
       "es": [
         "GeoSampa sin el cuadriculado: las capas que la Municipalidad publica a partir de grillas (franja no edificable, carta geotécnica, masas de agua, represa, cuadernos de drenaje, cuenca Billings y las manchas de inundación de 5, 25 y 100 años) se suavizaron -- bordes lisos y, en las manchas de inundación, miles de cuadraditos se volvieron una sola mancha. Los archivos quedaron hasta 5 veces más chicos."
-      ]
-    },
-    {
-      "versao": "0.274.0",
-      "data": "30/11/2026",
-      "itens": [
-        "Postos de combustível, um só por posto e todos classificados: no Brasil vale a ANP (todo posto em funcionamento tem registro) -- cada posto aparece uma vez, com a nota de 0 a 5; o que vem de outras fontes e já está na ANP (até pela bandeira ou pelo nome) não repete. Os postos sem registro na ANP (e os de outros países) aparecem no mesmo estilo, na bolinha cinza \"–\", e ao tocar mostram \"sem registro na ANP\"."
-      ],
-      "en": [
-        "Gas stations, one per station and all classified: in Brazil the ANP rules (every operating station is registered) -- each station shows once with its 0-5 rating; stations from other sources already in the ANP (even by brand or name) do not repeat. Stations not registered with the ANP (and those in other countries) show in the same style, as a grey \"–\" dot, and tapping says \"not registered with ANP\"."
-      ],
-      "es": [
-        "Gasolineras, una sola por gasolinera y todas clasificadas: en Brasil manda la ANP (toda gasolinera en funcionamiento está registrada) -- cada una aparece una vez con su nota de 0 a 5; las de otras fuentes que ya están en la ANP (incluso por bandera o nombre) no se repiten. Las que no tienen registro en la ANP (y las de otros países) aparecen con el mismo estilo, en el punto gris \"–\", y al tocar dicen \"sin registro en la ANP\"."
       ]
     }
   ]
