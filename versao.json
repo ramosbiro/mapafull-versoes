@@ -1,16 +1,37 @@
 {
   "nome": "Vrumbi",
-  "versao": "0.283.0",
-  "codigo": 540,
+  "versao": "0.284.0",
+  "codigo": 541,
   "data": "18/12/2026",
-  "tamanho": 124820489,
-  "sha256": "d0824cd7193c5539aa387f16a743e1c9328260247ccf0f2d1783322608df61ea",
-  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.283.0/Vrumbi-0.283.0.apk",
-  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.283.0/Vrumbi-relogio-0.283.0.apk",
+  "tamanho": 124826265,
+  "sha256": "cbb54c544dde36c12b58bf14084cfa48dac04a2ea581e2ceae59c5c48222c303",
+  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.284.0/Vrumbi-0.284.0.apk",
+  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.284.0/Vrumbi-relogio-0.284.0.apk",
   "notas": [
-    "Widget de clima e relógio: escolha o aplicativo que abre ao tocar na hora, na data e no resto do widget. Com o Wakedrim instalado, a hora já abre ele direto, sem o Android perguntar."
+    "Céu em perspectiva: as nuvens agora são uma camada de verdade lá em cima, grandes sobre você e cada vez menores até sumirem no horizonte, e acompanham o giro e a inclinação do mapa.",
+    "Chuva, garoa, neve e tempestade também em perspectiva: gotas finas e miúdas ao longe, poucas e rápidas perto, e um véu cinza no horizonte quando chove forte. O relâmpago clareia as nuvens.",
+    "Sol e Lua na mesma régua do céu: a luz deles acende a borda das nuvens do lado certo."
   ],
   "versoes": [
+    {
+      "versao": "0.284.0",
+      "data": "18/12/2026",
+      "itens": [
+        "Céu em perspectiva: as nuvens agora são uma camada de verdade lá em cima, grandes sobre você e cada vez menores até sumirem no horizonte, e acompanham o giro e a inclinação do mapa.",
+        "Chuva, garoa, neve e tempestade também em perspectiva: gotas finas e miúdas ao longe, poucas e rápidas perto, e um véu cinza no horizonte quando chove forte. O relâmpago clareia as nuvens.",
+        "Sol e Lua na mesma régua do céu: a luz deles acende a borda das nuvens do lado certo."
+      ],
+      "en": [
+        "Sky in perspective: clouds are now a real layer up high, large above you and smaller and smaller until they fade into the horizon, following the map as it turns and tilts.",
+        "Rain, drizzle, snow and storms in perspective too: thin, tiny drops far away, few and fast ones up close, and a grey veil on the horizon in heavy rain. Lightning lights up the clouds.",
+        "Sun and Moon on the same sky scale: their light brightens the edges of the clouds on the right side."
+      ],
+      "es": [
+        "Cielo en perspectiva: las nubes ahora son una capa real allá arriba, grandes sobre ti y cada vez más pequeñas hasta perderse en el horizonte, y siguen el giro y la inclinación del mapa.",
+        "Lluvia, llovizna, nieve y tormenta también en perspectiva: gotas finas y diminutas a lo lejos, pocas y rápidas de cerca, y un velo gris en el horizonte con lluvia fuerte. El relámpago ilumina las nubes.",
+        "Sol y Luna en la misma escala del cielo: su luz enciende el borde de las nubes del lado correcto."
+      ]
+    },
     {
       "versao": "0.283.0",
       "data": "18/12/2026",
@@ -185,19 +206,6 @@
       ],
       "es": [
         "Mapas sin conexión de 30 países y territorios más, entre ellos Trinidad y Tobago, Barbados, las Antillas Menores, Aruba, Curazao, Bonaire, Caimán, Turcas y Caicos, Bermudas, Malvinas, Islas del Canal, Isla de Man, Svalbard, Polinesia Francesa, Guam y Samoa Americana -- 217 países y territorios en total."
-      ]
-    },
-    {
-      "versao": "0.276.0",
-      "data": "01/12/2026",
-      "itens": [
-        "Todo país igual ao Brasil no mapa offline: além do mapa, das rotas e das divisas, o pacote de qualquer país (e de cada estado do Brasil) traz os lugares (comércio, serviços), os cadastros de empresas que existem lá (CNPJ no Brasil; França, México, Reino Unido, Canadá, Chile, Japão e outros) e os centros comerciais da área -- a busca e o \"o que tem aqui\" funcionam sem internet. Mapas baixados antes completam sozinhos no Wi-Fi."
-      ],
-      "en": [
-        "Every country like Brazil in the offline map: besides the map, routes and borders, the package of any country (and each Brazilian state) brings the places (shops, services), the business registries available there (CNPJ in Brazil; France, Mexico, UK, Canada, Chile, Japan and others) and the shopping centers of the area -- search and \"what is here\" work offline. Maps downloaded before complete by themselves on Wi-Fi."
-      ],
-      "es": [
-        "Todo país igual que Brasil en el mapa sin conexión: además del mapa, las rutas y los límites, el paquete de cualquier país (y de cada estado de Brasil) trae los lugares (comercios, servicios), los registros de empresas que existen allí (CNPJ en Brasil; Francia, México, Reino Unido, Canadá, Chile, Japón y otros) y los centros comerciales de la zona -- la búsqueda y el \"qué hay aquí\" funcionan sin internet. Los mapas descargados antes se completan solos con Wi-Fi."
       ]
     }
   ]
