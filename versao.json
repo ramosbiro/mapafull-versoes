@@ -1,19 +1,29 @@
 {
   "nome": "Vrumbi",
-  "versao": "0.282.0",
-  "codigo": 539,
-  "data": "15/12/2026",
-  "tamanho": 124807633,
-  "sha256": "ada52bd6f90c755a8643c6986173a476e069d60a4a568d413509ff53e5e5b6ec",
-  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.282.0/Vrumbi-0.282.0.apk",
-  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.282.0/Vrumbi-relogio-0.282.0.apk",
+  "versao": "0.283.0",
+  "codigo": 540,
+  "data": "18/12/2026",
+  "tamanho": 124820489,
+  "sha256": "d0824cd7193c5539aa387f16a743e1c9328260247ccf0f2d1783322608df61ea",
+  "apk": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.283.0/Vrumbi-0.283.0.apk",
+  "apkRelogio": "https://github.com/ramosbiro/mapafull-versoes/releases/download/v0.283.0/Vrumbi-relogio-0.283.0.apk",
   "notas": [
-    "Mapa sem internet de verdade: com sinal fraco (o celular mostra 4G ou 5G, mas nada chega), o mapa ficava preto esperando. Agora o mapa baixado vem sempre primeiro, com ou sem sinal, e a internet só completa o que você não baixou.",
-    "O mapa não troca mais entre \"da internet\" e \"baixado\": é um só, e por isso não some nem pisca quando o sinal oscila.",
-    "Sem internet, o mapa agora mostra os nomes das ruas e lugares (as letras passaram a vir dentro do app, nos alfabetos do mundo), e o cartão de onde você está lê a rua do próprio mapa.",
-    "Rotas: o Vrumbi confere se a internet responde antes de esperar os servidores. Sem resposta, calcula no próprio celular."
+    "Widget de clima e relógio: escolha o aplicativo que abre ao tocar na hora, na data e no resto do widget. Com o Wakedrim instalado, a hora já abre ele direto, sem o Android perguntar."
   ],
   "versoes": [
+    {
+      "versao": "0.283.0",
+      "data": "18/12/2026",
+      "itens": [
+        "Widget de clima e relógio: escolha o aplicativo que abre ao tocar na hora, na data e no resto do widget. Com o Wakedrim instalado, a hora já abre ele direto, sem o Android perguntar."
+      ],
+      "en": [
+        "Weather and clock widget: choose the app that opens when you tap the time, the date and the rest of the widget. With Wakedrim installed, the time opens it straight away, without Android asking."
+      ],
+      "es": [
+        "Widget de clima y reloj: elige la app que se abre al tocar la hora, la fecha y el resto del widget. Con Wakedrim instalado, la hora lo abre directo, sin que Android pregunte."
+      ]
+    },
     {
       "versao": "0.282.0",
       "data": "15/12/2026",
@@ -188,19 +198,6 @@
       ],
       "es": [
         "Todo país igual que Brasil en el mapa sin conexión: además del mapa, las rutas y los límites, el paquete de cualquier país (y de cada estado de Brasil) trae los lugares (comercios, servicios), los registros de empresas que existen allí (CNPJ en Brasil; Francia, México, Reino Unido, Canadá, Chile, Japón y otros) y los centros comerciales de la zona -- la búsqueda y el \"qué hay aquí\" funcionan sin internet. Los mapas descargados antes se completan solos con Wi-Fi."
-      ]
-    },
-    {
-      "versao": "0.275.0",
-      "data": "30/11/2026",
-      "itens": [
-        "GeoSampa sem o quadriculado: as camadas que a Prefeitura publica a partir de grades (Faixa Não Edificável, Carta Geotécnica, Massa d'Água, Represa, Cadernos de Drenagem, Mananciais Billings e as Manchas de Inundação de 5, 25 e 100 anos) foram suavizadas -- bordas lisas e, nas manchas de inundação, os milhares de quadradinhos viraram uma mancha só. Os arquivos ficaram até 5 vezes menores."
-      ],
-      "en": [
-        "GeoSampa without the pixelated look: layers the city publishes from grids (non-building strips, geotechnical chart, water bodies, reservoir, drainage plans, Billings watershed and the 5, 25 and 100-year flood zones) were smoothed -- clean edges, and in flood zones thousands of little squares became a single area. Files are up to 5 times smaller."
-      ],
-      "es": [
-        "GeoSampa sin el cuadriculado: las capas que la Municipalidad publica a partir de grillas (franja no edificable, carta geotécnica, masas de agua, represa, cuadernos de drenaje, cuenca Billings y las manchas de inundación de 5, 25 y 100 años) se suavizaron -- bordes lisos y, en las manchas de inundación, miles de cuadraditos se volvieron una sola mancha. Los archivos quedaron hasta 5 veces más chicos."
       ]
     }
   ]
